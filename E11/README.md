@@ -1,6 +1,6 @@
 # E11：A08 实验骨架
 
-状态：准备完成，实验、个人贡献、服务器集成和CI结果均待实际运行。
+状态：共同集成与个人专项分开验收。088的已知结果及其他成员计划见 CONTRIBUTIONS.md；不得把共同证据当作四人各自执行。
 
 A轨 BuildChecker 真实strace图接入缓存，target增量与全量一致；检查版本化报告。新增真实提交或适配测试，并验证 STALE_REPORT。B轨 DRAFT→固定MD→Patch→accepted，由B组执行与交换证据。
 
