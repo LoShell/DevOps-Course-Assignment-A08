@@ -1,0 +1,5 @@
+stage,student_id,round,source_sha,image_id,out,base_commit,target_commit,job_id,trace_id,archive,sha256,status
+E12,241250088,baseline,,,,,,,,,,PENDING
+E12,241250097,baseline,,,,,,,,,,PENDING
+E12,241250071,baseline,,,,,,,,,,PENDING
+E12,241250076,baseline,,,,,,,,,,PENDING

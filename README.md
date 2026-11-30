@@ -27,3 +27,7 @@ E8/E9 共同整合分支为 `a08/e8-e9`，个人分支为 `a08/<学号>/e8-e9`�
 按 Git 本地学号设置个人镜像；Makefile/Compose 保留为 E4 接口。
 2 GiB ECS 依次构建和运行，不在共享 root 下设置全局 Git 作者或认证。
 `work/` 原始证据不提交 Git，独立归档下载，见 [E5 提交检查表](E5/SUBMISSION.md)。
+
+## E10—E12 准备
+
+新增 [E10](E10/README.md)、[E11](E11/README.md)、[E12](E12/README.md) 骨架与E11/E12课程参考实现；实验结果待运行。协作约定见 [E12/WORKFLOW.md](E12/WORKFLOW.md)。
