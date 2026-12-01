@@ -1,6 +1,6 @@
 # E10 declarations
 
-负责人：邱莉扉 241250097。状态：本人声明专项实验、原始归档及电脑核验通过，当前PR/CI待办。
+负责人：邱莉扉 241250097。状态：本人声明专项实验、原始归档及电脑核验通过；个人PR https://github.com/LoShell/DevOps-Course-Assignment-A08/pull/29 已创建，CI以最终head的归档元数据为准。
 
 <!-- E10-241250097-2026-12-01 -->
 
@@ -16,4 +16,4 @@
 
 证据：`work/e10-A-manual.nJpXPR/personal/`，测试日志`work/e10-097-targeted-SLnwAuOP`、`work/e10-097-regression-dOZ7o8rV`；索引`E10/records/241250097-evidence-index.tsv`。个人性能full/inc=5.739687，是5次scan中位数比值。
 
-边界：版本断言仅覆盖本轮报告与样例提交绑定，不证明E11外层/内部commit不一致的消费者拒绝契约；该专项仍需独立反例与核验。原始包下载与bundle恢复核验通过；当前PR/CI待核实。
+边界：版本断言仅覆盖本轮报告与样例提交绑定，不证明E11外层/内部commit不一致的消费者拒绝契约；该专项仍需独立反例与核验。原始包下载与bundle恢复核验通过；报告提交后的CI另行按最终head核验。
