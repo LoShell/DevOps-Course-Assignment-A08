@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "cases": 11,
+  "base_commit": "d0e590be373bcf1bee5d49de1161aed1fc1792ae",
+  "target_commit": "c7ec48e5856313508c30cef1a5e1a256bb4b406c",
+  "job_id": "job-3033be5c587a4cd3bcb035fde540bcf2",
+  "trace_id": "trace-885030d77e30421788075688b6c6a5a1",
+  "original_incremental_sha256": "8ee10c8dba1bbf2510e03c0904f3c0e5b679363a2999ba459bb73793fbe027aa",
+  "downstream_patch_guard": "STALE_REPORT",
+  "scope": "General envelope consumer validation. Existing patch() independently rejects stale payloads; this audit does not claim an end-to-end MDFixer bypass.",
+  "source_sha": "fcd5ad47bb50379adfaab774b306bafe920fa7ab",
+  "image_id": "sha256:94d1d1d65c9b3dd50165ca259fed9479eb0d03750ae8aff55104ad72cdf7650e",
+  "out": "work/e11e12-097-postcommit-IgzSYM1S",
+  "archive": "/root/devops-submissions/241250097/E11/personal/run-kznQDOlH/E11-before-and-after-evidence.tar.gz",
+  "sha256": "68fcb7ef2a03867ebc31bf2383d778f88e1933ff2141bc29ce99e1403fd7581c",
+  "before_source_sha": "2f0186630703fa6d6f3cc9b2613ef4de581ce9aa",
+  "before_passed": false,
+  "outcomes": [
+    {
+      "case": "current-incremental",
+      "expected": null,
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "inner-commit-stale",
+      "expected": "STALE_REPORT",
+      "observed": "STALE_REPORT",
+      "passed": true
+    },
+    {
+      "case": "missing-inner-commit",
+      "expected": "SCHEMA_MISMATCH",
+      "observed": "SCHEMA_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "nonobject-data",
+      "expected": "SCHEMA_MISMATCH",
+      "observed": "SCHEMA_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "outer-commit-stale",
+      "expected": "STALE_REPORT",
+      "observed": "STALE_REPORT",
+      "passed": true
+    },
+    {
+      "case": "wrong-artifact-kind",
+      "expected": "ARTIFACT_TYPE_MISMATCH",
+      "observed": "ARTIFACT_TYPE_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "fixed-md-current",
+      "expected": null,
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "fixed-md-inner-stale",
+      "expected": "STALE_REPORT",
+      "observed": "STALE_REPORT",
+      "passed": true
+    },
+    {
+      "case": "full-check-without-data-commit",
+      "expected": null,
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "nonobject-envelope",
+      "expected": "SCHEMA_MISMATCH",
+      "observed": "SCHEMA_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "wrong-content-hash",
+      "expected": "ARTIFACT_HASH_MISMATCH",
+      "observed": "ARTIFACT_HASH_MISMATCH",
+      "passed": true
+    }
+  ]
+}

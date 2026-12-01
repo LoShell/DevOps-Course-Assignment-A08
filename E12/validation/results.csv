@@ -1,5 +1,5 @@
 stage,student_id,round,source_sha,image_id,out,base_commit,target_commit,job_id,trace_id,archive,sha256,status
 E12,241250088,baseline,,,,,,,,,,PENDING
-E12,241250097,baseline,,,,,,,,,,PENDING
 E12,241250071,baseline,,,,,,,,,,PENDING
 E12,241250076,baseline,,,,,,,,,,PENDING
+E12,241250097,cross-machine-audit,fcd5ad47bb50379adfaab774b306bafe920fa7ab,sha256:94d1d1d65c9b3dd50165ca259fed9479eb0d03750ae8aff55104ad72cdf7650e,work/e11e12-097-postcommit-IgzSYM1S,c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b,5348a9125827e1afcc79b2b2e51f78407b637b07,job-ce036ed08dc84d1681a5ea2fd4a38c18,trace-9add02d5527045ee8e68ea93fb5ae174,/root/devops-submissions/241250097/E12/cross-machine/run-NjM2xo2A/E12-input-chain-evidence.tar.gz,28741a482bccbf3646022bb9761e18a0c56ee5a32460954eeb198b2583b39e5e,PASS_PERSONAL_OFFLINE_INPUT_CHAIN_9_DOWNLOADS_B08_SOURCE_PENDING

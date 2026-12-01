@@ -1,5 +1,4 @@
 实验,数据来源,仓库,base_commit,target_commit,job_id,trace_id,报告路径,补丁路径,结果
-E11-A,,,,,,,,,
-E11-B,,,,,,,,,
-E12固定样例,,,,,,,,,
-E12真实项目,,,,,,,,,
+E11-A个人版本专项,097独立真实strace课程夹具,内部project.bundle,d0e590be373bcf1bee5d49de1161aed1fc1792ae,c7ec48e5856313508c30cef1a5e1a256bb4b406c,job-3033be5c587a4cd3bcb035fde540bcf2,trace-885030d77e30421788075688b6c6a5a1,work/e11e12-097-postcommit-IgzSYM1S/e11-evidence/integration/incremental-check.json,,PASS_11_CASES
+E11-B,B组独立原包待交换,,,,,,,,PENDING_GROUP_EVIDENCE
+E12真实课程派生项目,241250088客户端+B08服务;097离线核验,Delario17/DevOps-Course-Assignment:E3/cases/mdfixer-target/fixture,c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b,5348a9125827e1afcc79b2b2e51f78407b637b07,job-ce036ed08dc84d1681a5ea2fd4a38c18,trace-9add02d5527045ee8e68ea93fb5ae174,input/E12-A08-rDs6Xknc/incremental-check.json,input/E12-A08-rDs6Xknc/candidate.patch,PASS_9_DOWNLOADS_SOURCE_CONFIRMATION_PENDING
