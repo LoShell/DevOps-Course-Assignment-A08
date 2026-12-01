@@ -26,6 +26,8 @@ def artifact(path, out, job_id):
             'sha256': hashlib.sha256(path.read_bytes()).hexdigest(), 'bytes':path.stat().st_size}
 
 def check_envelope(report, commit, kind=None):
+    if not isinstance(report, dict):
+        raise Failure('SCHEMA_MISMATCH', 'Expected a report object')
     if report.get('schema_version') != 'e11e12-1':
         raise Failure('SCHEMA_MISMATCH', 'Expected e11e12-1')
     if report.get('commit') != commit:
@@ -34,6 +36,14 @@ def check_envelope(report, commit, kind=None):
         raise Failure('UPSTREAM_FAILED', 'Upstream stage did not succeed')
     if kind and report.get('kind') != kind:
         raise Failure('ARTIFACT_TYPE_MISMATCH', kind)
+    data = report.get('data')
+    if report.get('kind') in ('incremental-check', 'fixed-md'):
+        if not isinstance(data, dict) or 'commit' not in data:
+            raise Failure('SCHEMA_MISMATCH', 'Expected versioned report data')
+    # Raw full-check data has no commit; versioned payloads must agree with
+    # both the envelope and the requested source revision.
+    if isinstance(data, dict) and 'commit' in data and data['commit'] != commit:
+        raise Failure('STALE_REPORT', 'Report data belongs to another commit')
 
 def load_artifact(path, expected_sha256):
     data=path.read_bytes()
@@ -132,7 +142,8 @@ def execute(request, out, job_id=None):
         if mode in ('e11-b','e12'):
             reference=result['stages'][-1]['artifact']
             md_envelope=load_artifact(out/(md_envelope['kind']+'.json'),reference['sha256'])
-            check_envelope(md_envelope,target_sha)
+            expected_kind='fixed-md' if mode=='e11-b' else 'incremental-check'
+            check_envelope(md_envelope,target_sha,expected_kind)
             current=md_envelope['data']
             before=(target/'Makefile').read_bytes()
             diff,edits=patch(target,current)
