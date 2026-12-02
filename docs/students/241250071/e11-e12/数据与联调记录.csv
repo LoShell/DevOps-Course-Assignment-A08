@@ -1,5 +1,5 @@
 实验,数据来源,仓库,base_commit,target_commit,job_id,trace_id,报告路径,补丁路径,结果
-E11-A,,,,,,,,,
-E11-B,,,,,,,,,
-E12固定样例,,,,,,,,,
-E12真实项目,,,,,,,,,
+E11-A,A08受控C/Make Git快照,work/e11-A-manual.uoVOFF/project,4639eec998dd8e30b368900e7202da6ac0a7036d,9494d88741a3c74af8ecb6f4d8852107e2c5fa53,job-335cfb5a4c754681b518935d429d5073,trace-c52bcd8e190747ed95ebde40c441deab,work/e11-A-manual.uoVOFF/run/incremental-check.json,,SUCCEEDED；target增量与真实全量findings一致；STALE_REPORT验证通过
+E11-B,B组专项范围，由B组执行,,,,,,, ,NOT_EXECUTED_BY_241250071
+E12固定样例,A08个人E12验证器单元测试,,,,,,labs/e11e12/test_e12_241250071.py,,2项通过；B08 profile接受且A08目标名拒绝
+E12真实项目,B08已完成目录化C/Make任务，只读API核验,B08远端既有job,c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b,5348a9125827e1afcc79b2b2e51f78407b637b07,job-ce036ed08dc84d1681a5ea2fd4a38c18,trace-9add02d5527045ee8e68ea93fb5ae174,work/e12-B08-verify.h7zlZ3/summary.json,candidate.patch,SUCCEEDED；只读验证通过；未重跑B08任务
