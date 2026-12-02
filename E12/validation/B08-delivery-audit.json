@@ -1,0 +1,63 @@
+{
+  "status": "PASS_OFFLINE_DELIVERY_AUDIT",
+  "source": "B08 delivery B08-E11B-E12.zip",
+  "archive_sha256": "f585d9b2be2779a0b6e7c6aab395a3febc6b850f10c38709b4bfbb16c1a9f484",
+  "local_archive": "Lab/lab10-12/B08-E11B-E12.zip",
+  "delivered_file_checksums_verified": 440,
+  "runner_commits": {
+    "e11_b": "ca71110db2109619d7ee3eca38e75ef33722239f",
+    "e12_formal_server": "a289591e64d34144ed87656269bbc16b365fc78b",
+    "e12_report_merge": "6613053a586b31e990b31dff06698ca32044a128"
+  },
+  "runs": [
+    {
+      "directory": "E11-B/baseline",
+      "job_id": "job-a8355121b7564cce8477ddd68c839328",
+      "trace_id": "trace-16334ae15f3c43cbb63386f5413a123e",
+      "status": "SUCCEEDED",
+      "error": null,
+      "base_commit": "5ae085b2544cff4cbbc71fd516aad915e7318383",
+      "target_commit": "814dec4ee4a84070de15b6eae57ef330f3a9ad7b",
+      "manifest_entries_verified": 96,
+      "result_sha256": "ab6e566a2a834aa1bd205ac86d1becb6d8fbd2455115370c490c9ecfc3c3023b"
+    },
+    {
+      "directory": "E11-B/macro",
+      "job_id": "job-20b6e7ada90842159c0d0a99966181f6",
+      "trace_id": "trace-f265324a3cbb436ab3f43fb45ce2429c",
+      "status": "SUCCEEDED",
+      "error": null,
+      "base_commit": "5ae51c307c3ca53aedc7303d8999de5ef9bf4bf0",
+      "target_commit": "a95714175e41bab3e52d2a778d5663e2f9715fff",
+      "manifest_entries_verified": 96,
+      "result_sha256": "d284943230e31324f081c886a48eefe4dd78a65dab3d4a8f487f77a983b19b39"
+    },
+    {
+      "directory": "E11-B/stale",
+      "job_id": "job-3371c9775b0f43f6b866c7204306fb4c",
+      "trace_id": "trace-c27319d6f3ce49c686c8f44abbf0eabb",
+      "status": "FAILED",
+      "error": {
+        "code": "STALE_REPORT",
+        "message": "Report belongs to another commit"
+      },
+      "base_commit": "5ae51c307c3ca53aedc7303d8999de5ef9bf4bf0",
+      "target_commit": "a95714175e41bab3e52d2a778d5663e2f9715fff",
+      "manifest_entries_verified": 46,
+      "result_sha256": "a09e51e23eb2f3fa59a76e4f4aa3679fea95d618c34aecf76b15c9fe6c3798c5"
+    },
+    {
+      "directory": "E12-server/evidence",
+      "job_id": "job-ce036ed08dc84d1681a5ea2fd4a38c18",
+      "trace_id": "trace-9add02d5527045ee8e68ea93fb5ae174",
+      "status": "SUCCEEDED",
+      "error": null,
+      "base_commit": "c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b",
+      "target_commit": "5348a9125827e1afcc79b2b2e51f78407b637b07",
+      "manifest_entries_verified": 161,
+      "result_sha256": "048ac8d81c04d0f57f53d4e932ee2ee4b37ad1c7fc59ccf652e6c24be29e7e08"
+    }
+  ],
+  "client_server_identical_files": 9,
+  "scope": "Delivered records and bytes verified; no independent rebuild or rerun of B08 deployment."
+}

@@ -1,5 +1,5 @@
 实验,数据来源,仓库,base_commit,target_commit,job_id,trace_id,报告路径,补丁路径,结果
-E11-A,,,,,,,,,
-E11-B,,,,,,,,,
-E12固定样例,,,,,,,,,
-E12真实项目,,,,,,,,,
+E11正常配置,课程生成独立C/Make项目,work/e11-241250076-k6iApaIs/evidence/project,49669c28551650a532c8faf34a8fde1289752a3b,088ad0ca37d2892f68962a4fbe7b779a581695ed,job-a9aca06d21674e25bd8549020da2fc37,trace-c72397d76d424b079c6f581a16c6489f,work/e11-241250076-k6iApaIs/evidence/healthy/result.json,,SUCCEEDED
+E11不支持配置,同一课程样例,work/e11-241250076-k6iApaIs/evidence/project,49669c28551650a532c8faf34a8fde1289752a3b,26922bf65119d39e84f824a318e5080fd8128b03,job-36bbcd493a63413aa0ae6976089b5f56,trace-f67a85a81ee24a5da2b33f38abf89899,work/e11-241250076-k6iApaIs/evidence/unsupported/result.json,,FAILED_EXPECTED
+E12隔离API,独立课程样例,work/e12-241250076-CLqak8j0/evidence/isolated/data/project,067a705f1d551305ce571d4ee50f713851b92eee,156f4a401a315e294b7d8f7d8bdbf573775403f6,job-5d34d06837e84a4d91aa88e27156d4b3,trace-d88f067a9cd14740a05c83b3c35c29e1,work/e12-241250076-CLqak8j0/evidence/artifacts-response.json,,FAILED_EXPECTED
+E12共同跨机引用,B08 E3课程案例适配,B08部署,c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b,5348a9125827e1afcc79b2b2e51f78407b637b07,job-ce036ed08dc84d1681a5ea2fd4a38c18,trace-9add02d5527045ee8e68ea93fb5ae174,Lab/241250088/E12/cross-machine/run-39o1BY1l,,REFERENCE_241250088_AND_B08

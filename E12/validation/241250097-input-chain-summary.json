@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "job_id": "job-ce036ed08dc84d1681a5ea2fd4a38c18",
+  "trace_id": "trace-9add02d5527045ee8e68ea93fb5ae174",
+  "base_commit": "c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b",
+  "target_commit": "5348a9125827e1afcc79b2b2e51f78407b637b07",
+  "execution_image_id": "sha256:87e144519b11dbbcda65a163c42c78d7804e58ff8b805bb9b3538f30fd3d9a9b",
+  "input_report": {
+    "uri": "artifact://job-ce036ed08dc84d1681a5ea2fd4a38c18/incremental-check.json",
+    "sha256": "f739d70623ecb9832e1eda7ff8eab258a3395de8a770327c6674f4f027d88bb8",
+    "bytes": 2785
+  },
+  "patch": {
+    "file": "Makefile",
+    "target": "build/main.o",
+    "removed_dependencies": [],
+    "added_dependencies": [
+      "include/config.h",
+      "include/version.h"
+    ],
+    "other_changed_lines": 0
+  },
+  "verified_downloads": [
+    {
+      "path": "full-check.json",
+      "sha256": "a9ac8f224674ed31b9a1239dc28aa57bec68f4c56f1ce3fdf23e049b2540757c",
+      "bytes": 3318
+    },
+    {
+      "path": "baseline-full/actual-graph.json",
+      "sha256": "c05f4993b10bed849d514f0367c13a6eb324612e954bbf6aaf9a7bfbaa8e8056",
+      "bytes": 1011
+    },
+    {
+      "path": "incremental-check.json",
+      "sha256": "f739d70623ecb9832e1eda7ff8eab258a3395de8a770327c6674f4f027d88bb8",
+      "bytes": 2785
+    },
+    {
+      "path": "target-full/findings.json",
+      "sha256": "29173f6d50066ffec5ac33afffe060c664abb6ba0c6413bd40d8411849dccd76",
+      "bytes": 2902
+    },
+    {
+      "path": "repair.json",
+      "sha256": "e0b73038a88e773f0144121e4a41668be2fc3e613fa74bbac7ad701b5440ed9d",
+      "bytes": 1253
+    },
+    {
+      "path": "candidate.patch",
+      "sha256": "1b68c34c26877913aff3a6b587a7fb057865037c670586aa0b354ddbabf581df",
+      "bytes": 308
+    },
+    {
+      "path": "recheck.json",
+      "sha256": "5c0d15ed991990ceb8643569402cd1a3eee4c4a7c7a7b40d73c978d8ed3f20f9",
+      "bytes": 1203
+    },
+    {
+      "path": "validation/validation.json",
+      "sha256": "0aedd844e45d87669ff3c7ad42fcb15414453a14882df2fa6335997367390c37",
+      "bytes": 223
+    },
+    {
+      "path": "validation/program-output.json",
+      "sha256": "a49d8a18c020e50a9c013a7fa1c1794d77e3b17555bcd02e9c54c82e0e7dc328",
+      "bytes": 53
+    }
+  ],
+  "verified_download_count": 9,
+  "manifest_artifact_count": 161,
+  "scope": "Offline verification of 9 leader-downloaded artifacts, their recorded HTTP hashes, same-job identity, actual incremental input and patch. Validation/output are B08 recorded results, not rerun by 097.",
+  "limits": [
+    "Server deployment source and execution image provenance require B08 same-job confirmation.",
+    "Artifacts without local bytes, server Git bundle, full traces and independent E11-B are not audited by this script."
+  ],
+  "unprovided_artifact_count": 152,
+  "audit_source_sha": "fcd5ad47bb50379adfaab774b306bafe920fa7ab",
+  "audit_image_id": "sha256:94d1d1d65c9b3dd50165ca259fed9479eb0d03750ae8aff55104ad72cdf7650e",
+  "archive": "/root/devops-submissions/241250097/E12/cross-machine/run-NjM2xo2A/E12-input-chain-evidence.tar.gz",
+  "sha256": "28741a482bccbf3646022bb9761e18a0c56ee5a32460954eeb198b2583b39e5e",
+  "shared_executor": "241250088 client against B08",
+  "auditor": "241250097"
+}
