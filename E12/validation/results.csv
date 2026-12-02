@@ -1,5 +1,5 @@
 stage,student_id,round,source_sha,image_id,out,base_commit,target_commit,job_id,trace_id,archive,sha256,status
-E12,241250088,baseline,,,,,,,,,,PENDING
 E12,241250097,baseline,,,,,,,,,,PENDING
 E12,241250071,baseline,,,,,,,,,,PENDING
 E12,241250076,baseline,,,,,,,,,,PENDING
+E12,241250088,cross-machine,,sha256:87e144519b11dbbcda65a163c42c78d7804e58ff8b805bb9b3538f30fd3d9a9b,/root/241250088/B08-A08-E12/E12-A08-rDs6Xknc,c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b,5348a9125827e1afcc79b2b2e51f78407b637b07,job-ce036ed08dc84d1681a5ea2fd4a38c18,trace-9add02d5527045ee8e68ea93fb5ae174,/root/devops-submissions/241250088/E12/cross-machine/run-39o1BY1l/E12-A08-B08-evidence.tar.gz,8eb99883221b9b8f2047ef7585ab280f512b1cb247c4a955c6e6e50993037d33,PASS_CLIENT_ARCHIVE_VERIFIED_B08_PROVENANCE_PENDING
