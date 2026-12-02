@@ -2,4 +2,4 @@ stage,student_id,round,source_sha,image_id,out,base_commit,target_commit,job_id,
 E12,241250088,baseline,,,,,,,,,,PENDING
 E12,241250097,baseline,,,,,,,,,,PENDING
 E12,241250071,baseline,,,,,,,,,,PENDING
-E12,241250076,baseline,,,,,,,,,,PENDING
+E12,241250076,personal-isolated,a2072b61cae3e11e9c4b3f21e22fe66d81573688,sha256:67a6a7c35dac9aa2089cb1a68db0d64025293e45470494fed699b7a5a8e3b804,work/e12-241250076-CLqak8j0,067a705f1d551305ce571d4ee50f713851b92eee,156f4a401a315e294b7d8f7d8bdbf573775403f6,job-5d34d06837e84a4d91aa88e27156d4b3,trace-d88f067a9cd14740a05c83b3c35c29e1,/root/devops-submissions/241250076/E12/personal/run-n2n2WpsT/E12-personal-evidence.tar.gz,00509252e015379b198524b20aa084b50e338770e28ec8ffae0139de21572cd4,PASS_EXPECTED_FAILURE_ARCHIVE_VERIFIED
