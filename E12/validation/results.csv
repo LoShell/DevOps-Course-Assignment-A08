@@ -1,5 +1,5 @@
 stage,student_id,round,source_sha,image_id,out,base_commit,target_commit,job_id,trace_id,archive,sha256,status
 E12,241250088,baseline,,,,,,,,,,PENDING
 E12,241250097,baseline,,,,,,,,,,PENDING
-E12,241250071,baseline,,,,,,,,,,PENDING
+E12,241250071,cross-machine-readonly,12b26489625dc9b585f9716403e6854b8612d149,sha256:02e3cbd626398515a3b3d47e0672017ea9d1013bf7aec8c00bbb4134429653e0,work/e12-B08-verify.h7zlZ3,c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b,5348a9125827e1afcc79b2b2e51f78407b637b07,job-ce036ed08dc84d1681a5ea2fd4a38c18,trace-9add02d5527045ee8e68ea93fb5ae174,/root/devops-submissions/241250071/E12/cross-machine/run-20261201-194354,b8d3efa3b7ca1415e1ce41497ad52c0487beb9d659ac7567c734494e9430ac7b,PASS; B08 existing job read-only verification; no remote rerun
 E12,241250076,baseline,,,,,,,,,,PENDING

@@ -1,5 +1,6 @@
 stage,student_id,round,source_sha,image_id,out,base_commit,target_commit,job_id,trace_id,archive,sha256,status
 E10,241250088,baseline,,,,,,,,,,PENDING
 E10,241250097,baseline,,,,,,,,,,PENDING
-E10,241250071,baseline,,,,,,,,,,PENDING
+E10,241250071,baseline,4259202a6ad3f5f8da4bb8a38813a3a897300cb9,sha256:ac9488455abe7567438f7ccfc4b826aef5021efece7be18cc8fc8022768969c7,work/e10-A-manual.ss4ze8,,,,,/root/devops-submissions/241250071/E10/baseline/run-20261201-112356,fcfcc55c720526a05409d57b4f494ef1b909dc13fdd40bd529ba3904e522a576,PASS; 30 incremental/full pairs; source and evidence SHA256 in SHA256SUMS.txt
+E10,241250071,personal,20c37e00077442a60824eb798c1a992b21a29d98,sha256:ac9488455abe7567438f7ccfc4b826aef5021efece7be18cc8fc8022768969c7,work/e10-A-manual.zAv9AM,,fe2c6479a769fa08e25932c70506cf83e2979769,,,/root/devops-submissions/241250071/E10/personal/run-20261201-113427,b2cfd5da4d0a65440ee1c5974f381aeb5edff01783fdf9780517a2db9d0e5aa2,PASS; 5 incremental/full pairs; directed 1 and regression 17 passed
 E10,241250076,baseline,,,,,,,,,,PENDING

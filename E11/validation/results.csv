@@ -1,5 +1,5 @@
 stage,student_id,round,source_sha,image_id,out,base_commit,target_commit,job_id,trace_id,archive,sha256,status
 E11,241250088,baseline,,,,,,,,,,PENDING
 E11,241250097,baseline,,,,,,,,,,PENDING
-E11,241250071,baseline,,,,,,,,,,PENDING
+E11,241250071,personal,84df0c52d46b7ec37411240b5b57f7dabea5ccff,sha256:02e3cbd626398515a3b3d47e0672017ea9d1013bf7aec8c00bbb4134429653e0,work/e11-A-manual.uoVOFF,4639eec998dd8e30b368900e7202da6ac0a7036d,9494d88741a3c74af8ecb6f4d8852107e2c5fa53,job-335cfb5a4c754681b518935d429d5073,trace-c52bcd8e190747ed95ebde40c441deab,/root/devops-submissions/241250071/E11/personal/run-20261201-191300,e1f92bbcdd2ec396a707397c1938c3b7b67a76f43a66145e6fa43ab93eeb7bc4,PASS; real graph integration; STALE_REPORT; project bundle and SHA256SUMS included
 E11,241250076,baseline,,,,,,,,,,PENDING

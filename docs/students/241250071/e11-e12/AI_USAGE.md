@@ -50,4 +50,4 @@
 - E12 后完整 E11/E12 回归 13 项通过；
 - E10、E11、E12 的已完成归档均已下载并完成本地 SHA-256 校验。
 
-个人 PR：[ #30 ](https://github.com/LoShell/DevOps-Course-Assignment-A08/pull/30)。 最新 head SHA：`d0e9d8c8c4ac9be37dd5d4d8256dcac7ab7a93c4`。PR CI 三项均为 success：[46649414367](https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/46649414367)、[46649414585](https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/46649414585)、[46649414380](https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/46649414380)。暂不合并，等待组长最终审阅。
+个人 PR：[ #30 ](https://github.com/LoShell/DevOps-Course-Assignment-A08/pull/30)。 最新 head SHA：`4bff730d43e118338f3c0a4b5b2b2791807921f9`。PR CI 三项均为 success：[46650875436](https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/46650875436)、[46650875209](https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/46650875209)、[46650875412](https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/46650875412)。暂不合并，等待组长最终审阅。
