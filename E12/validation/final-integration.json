@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "integrated_sha": "7c0f0d49f39af8eb3d0f6d8eeb0a860cabf280fb",
+  "recovery_sha": "1ed9250892891ae2de6d4bcc11025ded9ef3db97",
+  "tests": {
+    "e8e10": 20,
+    "e11e12": 25,
+    "recovery_targeted": 1,
+    "recovery_regression": 22
+  },
+  "test_source_identical": true,
+  "archive_directory": "Lab/241250088/E10-E12/final-integration/run-Un51wS2d",
+  "archive_sha256": {
+    "final-integration-evidence.tar.gz": "43ae60f1c52961a874129e4c72b9f3a619d8b39b09869e7da70380fe7bfb1baf",
+    "integrated-source.tar": "a142f1127bc073af6db591d0173804530bd9063cbc303f560cbd093fb2acb799",
+    "README.txt": "22ce346d9c766a1d87bab6a930b553d3e875d6a25c922aaf9f1073163da22613",
+    "restart-test-source.tar": "3a69876d28f0ad4f55df527c0a5cd047fa736414a1b433fb895661f4ad34b556"
+  },
+  "scope": "Four-member source integration matches current Python implementation; persisted-state recovery uses synthetic initial states and real isolated HTTP service; not a live build crash experiment.",
+  "ci": "Final shared-branch push checks pending; not marked passed in advance"
+}

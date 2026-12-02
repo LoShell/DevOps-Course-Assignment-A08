@@ -1,7 +1,7 @@
-# E10：A08 实验骨架
+# E10：一致性与性能验证
 
-状态：准备完成，实验、个人贡献、服务器集成和CI结果均待实际运行。
+四人各自基线30对、个人新增场景5对均已有报告及原包核验；扫描性能按实际值记录。
 
-A轨六场景 unchanged/body/include/declaration/flags/header 各5次；完整 actual/declared/findings 一致；30对原始JSON、results.csv、performance-summary.csv、gate.json、最终动态重检。新增独立场景5次并解释真实计时。
+最终组合回归：E8–E10 20项、E11–E12 25项通过，实际运行源码7c0f0d49f39af8eb3d0f6d8eeb0a860cabf280fb。最终共同分支CI按本次推送另核对，尚未合入main或提交平台。
 
-分工见 CONTRIBUTIONS.md；个人记录见 records/，专项见 review/，证据索引见 validation/。服务器操作文档保存在仓库外 Lab 文件夹。
+共同报告见docs/e10-a.md；个人记录见records/，专项见review/。总交付索引见E12/SUBMISSION.md，最终回归身份见E12/validation/final-integration.json。原始大包仅留在仓库外Lab。
