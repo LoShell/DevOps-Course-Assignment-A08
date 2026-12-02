@@ -1,0 +1,103 @@
+{
+  "raw_archives": {
+    "student_id": "241250097",
+    "stage": "E10",
+    "packs": {
+      "baseline": {
+        "remote": "/root/devops-submissions/241250097/E10/baseline/run-i4qsjxvp",
+        "source": "4259202a6ad3f5f8da4bb8a38813a3a897300cb9",
+        "base": "d4290097c51a1ac0c8ee5386ddc07a912cbbf709",
+        "target": "865c19c97df15839a50404e1f0e149cf4c5034ce",
+        "trace": "e6-7fb3fa37eb50470e8898e83cec34c919",
+        "sha256": {
+          "E10-baseline-evidence.tar.gz": "04ea86b88375eea66219080d77f677562203f8f7770bba80e356fd5ebe04e348",
+          "E10-project.bundle": "2cc3064e0fe8c3bd7af46768dd6e341ab52976007c519b1c0abf94b9f6ee6e27",
+          "EVIDENCE-INDEX.tsv": "2b2acbb1155adbd1ce045d1a4ff707c8a41cc7272462380f926b94748d46b2e7",
+          "archive-creation.log": "4f31aef430182e82f7ea885b1ae1302ef5e8eefe1e9e62b2c32d1f035fbf56f9",
+          "provenance.json": "a52966a1e68a81fcb06cd7aa6a7404c092eb9b091de09631ec92b76cf6adddb5",
+          "student-source.tar": "798572b9a66b1230227c1e4d985ef86215aae38a737dca12555a07c116e7debe",
+          "RAW-SHA256SUMS.txt": "81057bfa35bf479b3425060f0aa851eb82ff80171958bf9664690051b63ceed2"
+        },
+        "evidence_name": "E10-baseline-evidence.tar.gz"
+      },
+      "personal": {
+        "remote": "/root/devops-submissions/241250097/E10/personal/run-zlqxxpbl",
+        "source": "50cfa694f317d57421a7bc8c231a8df7269687ec",
+        "base": "595200fd8e550e208be7207bb16b379d9b7a100b",
+        "target": "70b09998198b81be13d8fb31533d2071bb62ab82",
+        "trace": "e6-08f1f1c8344d47f1999ccd90df6a5447",
+        "sha256": {
+          "E10-personal-evidence.tar.gz": "8a95abb606ad1891bd2f43209a2a0e05c3ef247b07541f775124b88395aedab2",
+          "E10-project.bundle": "52dc0e187169fed614043f47b8af168bd59c0fc034df138bb0aeb323589e57bf",
+          "EVIDENCE-INDEX.tsv": "a33ea27bc81a53cfe08a4160527d02d105ae91cdb7fd54e39aa45f23272f7320",
+          "archive-creation.log": "5b15906ef5ae71407d31acbf8a450705564261094eb769b7c0ff89a3a7672619",
+          "provenance.json": "7d5b47b1699c6ac3250ef91cbc58bb8ff714e21beea346169b2dcdfe04b9564b",
+          "student-source.tar": "7e0b22e6e07202dc8f3e38646b9c6402a6f83e1fdb9ce1d76e4b49627b7c0b2d",
+          "RAW-SHA256SUMS.txt": "8424301d1744860664d80cc1f5d3c5170663cb0ee5556a00429d688c4c653606"
+        },
+        "evidence_name": "E10-personal-evidence.tar.gz"
+      }
+    }
+  },
+  "local_verification": {
+    "checked_at": "2026-12-01T17:27:28.801701+08:00",
+    "scope": "Raw source/bundle/evidence download hashes, reports, test logs and restored project commits; final document/CI supplements pending",
+    "rounds": {
+      "baseline": {
+        "passed": true,
+        "local": "E:\\大三上\\DevOps\\labs\\E10-241250097\\Lab\\241250097\\E10\\baseline\\run-i4qsjxvp",
+        "remote": "/root/devops-submissions/241250097/E10/baseline/run-i4qsjxvp",
+        "source": "4259202a6ad3f5f8da4bb8a38813a3a897300cb9",
+        "base": "d4290097c51a1ac0c8ee5386ddc07a912cbbf709",
+        "target": "865c19c97df15839a50404e1f0e149cf4c5034ce",
+        "trace": "e6-7fb3fa37eb50470e8898e83cec34c919",
+        "raw_pairs": 30,
+        "indexed_files": 116,
+        "restored_project": "E:\\大三上\\DevOps\\labs\\E10-241250097\\local-e10-verify-7y1ojjoe\\baseline\\restored-project",
+        "checked_internal_commits": [
+          "507dca8eb58daf989a36fce59c05dcb5487f257b",
+          "865c19c97df15839a50404e1f0e149cf4c5034ce",
+          "8e79c10404bfc2d3d28f39dff74cf8e4b04c6e6b",
+          "b270223731538f42850a77521bd6b4553f2a0661",
+          "b2cac0f324542dfe8945b643292647f5df6b0054",
+          "d4290097c51a1ac0c8ee5386ddc07a912cbbf709"
+        ],
+        "artifacts_sha256": {
+          "E10-baseline-evidence.tar.gz": "04ea86b88375eea66219080d77f677562203f8f7770bba80e356fd5ebe04e348",
+          "E10-project.bundle": "2cc3064e0fe8c3bd7af46768dd6e341ab52976007c519b1c0abf94b9f6ee6e27",
+          "EVIDENCE-INDEX.tsv": "2b2acbb1155adbd1ce045d1a4ff707c8a41cc7272462380f926b94748d46b2e7",
+          "archive-creation.log": "4f31aef430182e82f7ea885b1ae1302ef5e8eefe1e9e62b2c32d1f035fbf56f9",
+          "provenance.json": "a52966a1e68a81fcb06cd7aa6a7404c092eb9b091de09631ec92b76cf6adddb5",
+          "student-source.tar": "798572b9a66b1230227c1e4d985ef86215aae38a737dca12555a07c116e7debe",
+          "RAW-SHA256SUMS.txt": "81057bfa35bf479b3425060f0aa851eb82ff80171958bf9664690051b63ceed2"
+        }
+      },
+      "personal": {
+        "passed": true,
+        "local": "E:\\大三上\\DevOps\\labs\\E10-241250097\\Lab\\241250097\\E10\\personal\\run-zlqxxpbl",
+        "remote": "/root/devops-submissions/241250097/E10/personal/run-zlqxxpbl",
+        "source": "50cfa694f317d57421a7bc8c231a8df7269687ec",
+        "base": "595200fd8e550e208be7207bb16b379d9b7a100b",
+        "target": "70b09998198b81be13d8fb31533d2071bb62ab82",
+        "trace": "e6-08f1f1c8344d47f1999ccd90df6a5447",
+        "raw_pairs": 5,
+        "indexed_files": 72,
+        "restored_project": "E:\\大三上\\DevOps\\labs\\E10-241250097\\local-e10-verify-7y1ojjoe\\personal\\restored-project",
+        "checked_internal_commits": [
+          "595200fd8e550e208be7207bb16b379d9b7a100b",
+          "70b09998198b81be13d8fb31533d2071bb62ab82"
+        ],
+        "artifacts_sha256": {
+          "E10-personal-evidence.tar.gz": "8a95abb606ad1891bd2f43209a2a0e05c3ef247b07541f775124b88395aedab2",
+          "E10-project.bundle": "52dc0e187169fed614043f47b8af168bd59c0fc034df138bb0aeb323589e57bf",
+          "EVIDENCE-INDEX.tsv": "a33ea27bc81a53cfe08a4160527d02d105ae91cdb7fd54e39aa45f23272f7320",
+          "archive-creation.log": "5b15906ef5ae71407d31acbf8a450705564261094eb769b7c0ff89a3a7672619",
+          "provenance.json": "7d5b47b1699c6ac3250ef91cbc58bb8ff714e21beea346169b2dcdfe04b9564b",
+          "student-source.tar": "7e0b22e6e07202dc8f3e38646b9c6402a6f83e1fdb9ce1d76e4b49627b7c0b2d",
+          "RAW-SHA256SUMS.txt": "8424301d1744860664d80cc1f5d3c5170663cb0ee5556a00429d688c4c653606"
+        }
+      }
+    },
+    "shared_lab_unchanged": true
+  }
+}

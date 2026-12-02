@@ -7,7 +7,7 @@ import pipeline
 import server
 
 class Contracts(unittest.TestCase):
-    def report(self):return {'schema_version':'e11e12-1','kind':'incremental-check','commit':'a'*40,'status':'SUCCEEDED'}
+    def report(self):return {'schema_version':'e11e12-1','kind':'incremental-check','commit':'a'*40,'status':'SUCCEEDED','data':{'commit':'a'*40}}
     def test_accept_current_report(self):pipeline.check_envelope(self.report(),'a'*40,'incremental-check')
     def test_reject_old_commit(self):
         with self.assertRaisesRegex(pipeline.Failure,'another commit'):pipeline.check_envelope(self.report(),'b'*40)
