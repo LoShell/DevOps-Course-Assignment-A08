@@ -3,7 +3,8 @@ x-common: &common
   image: ${E14_IMAGE:?set E14_IMAGE}
   pull_policy: never
   restart: unless-stopped
-  user: "0:0"
+  user: "${E14_UID:-0}:${E14_GID:-0}"
+  group_add: ["${E14_DOCKER_GID:-0}"]
   working_dir: /course
   environment:
     PYTHONPATH: /course/labs/e8e10:/course/labs/e11e12/vendor:/app
