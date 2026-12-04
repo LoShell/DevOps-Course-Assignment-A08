@@ -26,6 +26,7 @@ services:
   buildchecker:
     <<: *common
     environment:
+      HOME: /tmp
       E14_ROLE: buildchecker
       PYTHONDONTWRITEBYTECODE: "1"
     command: ["python3", "labs/e13e14/service.py"]
@@ -35,6 +36,7 @@ services:
   echecker:
     <<: *common
     environment:
+      HOME: /tmp
       E14_ROLE: echecker
       PYTHONDONTWRITEBYTECODE: "1"
     command: ["python3", "labs/e13e14/service.py"]
@@ -43,6 +45,7 @@ services:
   draft:
     <<: *common
     environment:
+      HOME: /tmp
       E14_ROLE: draft
       PYTHONDONTWRITEBYTECODE: "1"
     command: ["python3", "labs/e13e14/service.py"]
@@ -54,6 +57,7 @@ services:
   mdfixer:
     <<: *common
     environment:
+      HOME: /tmp
       E14_ROLE: mdfixer
       PYTHONDONTWRITEBYTECODE: "1"
     command: ["python3", "labs/e13e14/service.py"]

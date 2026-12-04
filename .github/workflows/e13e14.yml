@@ -55,6 +55,12 @@ jobs:
           python3 labs/e13e14/scan_runtime_logs.py work/ci-e14
           docker compose -f labs/e13e14/compose.yaml -p e14-ci logs --no-color > work/ci-e14-services.log
           python3 labs/e13e14/scan_runtime_logs.py work/ci-e14-services.log
+      - name: Collect service diagnostics
+        if: always()
+        run: |
+          mkdir -p work
+          E14_ROOT="$PWD" E14_IMAGE=course-e11e12:999999999 docker compose -f labs/e13e14/compose.yaml -p e14-ci logs --no-color > work/ci-e14-services-diagnostic.log
+          find work/ci-e14 -name '*stderr.log' -type f -exec sh -c 'echo "=== $1 ==="; tail -n 40 "$1"' sh {} \;
       - name: Stop only this Compose project
         if: always()
         run: |
