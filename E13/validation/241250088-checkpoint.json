@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-04",
+  "source_sha": "e9fb4ba022c59f17b31fc97cd2a927b52ce0e509",
+  "server_archive": "/root/241250088/E13-088-checkpoint-DIqjNLg3",
+  "local_archive": "D:\\MYfile\\3-1\\Devops\\Lab\\241250088\\E13\\E13-088-checkpoint-DIqjNLg3",
+  "archive_checks": [
+    {
+      "file": "tool-source-sha.txt",
+      "sha256": "bd7ebd08abeca192ca885bf2e87788197eb70de134df3fb30aca3261925a53eb"
+    },
+    {
+      "file": "tool-worktree-status.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "tool-worktree.patch",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "image-inspect.json",
+      "sha256": "8c7b78db16bfa4b559041765577491b028229edb0fd8f7dc5a367cb4eef1246a"
+    },
+    {
+      "file": "tool-source.tar",
+      "sha256": "a56ae66e9a74894352d15213626581a3b9bac8d0915f1ac7803d2448a19d1013"
+    },
+    {
+      "file": "tool-history.bundle",
+      "sha256": "39e192bf8c48da2139e069b209ebde183c331abe6c34e44c57ebd8b6811288a7"
+    },
+    {
+      "file": "E13-088-raw-evidence.tar.gz",
+      "sha256": "5955572fe2b56bd59c647fd32e58db8cf16c8c82363c75c4e0a126519b090312"
+    },
+    {
+      "file": "E13-project-inputs.tar.gz",
+      "sha256": "8156d6798f0cba38847219e271b5501bfc2f3bec0a2ce40279bc46f73a5185e8"
+    },
+    {
+      "file": "A08-project-v1-superseded.tar.gz",
+      "sha256": "8694b00473d7e8d204c402a000e518ee58d70ab29472f2b95d8ee6898df1696e"
+    },
+    {
+      "file": "A08-E13-project-v2.tar.gz",
+      "sha256": "99d7710727de411fa38119f283815198d37a7a5697544f7a945da9518702de02"
+    },
+    {
+      "file": "A08-on-B08-E13.tar.gz",
+      "sha256": "501a87a6a751beafa1de594e6cc3072f1cc0661ccfd56d476f4d1c9f6a9a7172"
+    },
+    {
+      "file": "evidence-paths.txt",
+      "sha256": "381ae6211a85fd23e12d49b8689e8c74ae31c9ca374c673c8730d7ad1433de33"
+    }
+  ],
+  "runs": [
+    {
+      "path": "work/e13-088-baseline-20261204-171645/pipeline/result.json",
+      "status": "FAILED",
+      "error": {
+        "code": "DRAFT_FAILED",
+        "message": "Docker client command exceeded 600s"
+      },
+      "target": "0fab89c13bc908d3e19bc7b6536ce16c53df0a6d",
+      "job_id": "job-43be1bbe2fae4db6be0e2ff7e5136206",
+      "trace_id": "trace-d610c24880d64c7792c538c9cbe4b416"
+    },
+    {
+      "path": "work/e13-088-baseline-mirror-wUH6cI2N/pipeline/result.json",
+      "status": "SUCCEEDED",
+      "error": null,
+      "target": "0fab89c13bc908d3e19bc7b6536ce16c53df0a6d",
+      "job_id": "job-61635b90d0fb40eb89b5759076134320",
+      "trace_id": "trace-1e6fc145443d4a15bd54a1daf61fb89a",
+      "verified_artifacts": 156
+    },
+    {
+      "path": "work/e13-088-on-b08-hW2kki2x/evidence/result.json",
+      "status": "SUCCEEDED",
+      "error": null,
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "job_id": "job-574a218e4def42ea90c985769fba6910",
+      "trace_id": "trace-cd5fdc6b669b4e65ab6e7b5854464e9d",
+      "verified_artifacts": 87
+    },
+    {
+      "path": "work/e13-088-own-project-YF3XHmpM/evidence/result.json",
+      "status": "FAILED",
+      "error": {
+        "code": "EXECUTION_FAILED",
+        "message": "[Errno 2] No such file or directory: '/course/work/e13-088-own-project-YF3XHmpM/evidence/target-project/Dockerfile.broken'"
+      },
+      "target": "41d43fde8e7e43dd05b7896eee81d98c9d42160a",
+      "job_id": "job-43556a7d4c7a4e7e9380e3aa95e6abbc",
+      "trace_id": "trace-d4ed810aa27f4a6ebd1b5870fcef59d7"
+    },
+    {
+      "path": "work/e13-088-own-project-fixed-ELGKgPBv/evidence/result.json",
+      "status": "FAILED",
+      "error": {
+        "code": "EXECUTION_FAILED",
+        "message": "Candidate changed the original base image tag"
+      },
+      "target": "3b913c4042fac60a1dffb826e52b6fbb7d2576b7",
+      "job_id": "job-989018d6c2364e31803bca7fc3fce61a",
+      "trace_id": "trace-5819cd2e76b2452db800cde3be922b98"
+    },
+    {
+      "path": "work/e13-088-own-project-ready-8dVSHR2n/evidence/result.json",
+      "status": "SUCCEEDED",
+      "error": null,
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-28f3fc58448047faaa32cb4fd331351d",
+      "trace_id": "trace-dba3f65e14af4553bc343d58290d9cdc",
+      "verified_artifacts": 159
+    },
+    {
+      "path": "work/e13-v2-package-replay-e05KtEoF/evidence/result.json",
+      "status": "SUCCEEDED",
+      "error": null,
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-416d652e3844432495d67d46564b5e29",
+      "trace_id": "trace-660c96a984d242428e7ef122c6a92feb",
+      "verified_artifacts": 159
+    }
+  ],
+  "scope": "本组回归和跨组A侧检测已核验；跨组B侧消费修复复检未签收，C1待闭环；C2-C8及E13整体门禁未判通过"
+}

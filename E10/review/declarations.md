@@ -1,5 +1,7 @@
 # E10 declarations
 
+> 最终状态：实验与个人贡献已合入main（PR #34）；下文SHA、日志、计时、CI及未完成项描述保留当轮历史。后续共同收尾见 [统一状态](../../E12/STATUS.md)。
+
 负责人：邱莉扉 241250097。状态：本人声明专项实验、原始归档及电脑核验通过；个人PR https://github.com/LoShell/DevOps-Course-Assignment-A08/pull/29 已创建，CI以最终head的归档元数据为准。
 
 <!-- E10-241250097-2026-12-01 -->

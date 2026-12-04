@@ -1,0 +1,47 @@
+{
+  "status": "包内7项哈希通过；源码运行待执行",
+  "archive_sha256": "bc3a51542381156b15c0c04253708bb3704d713b5210b2b4badf6d1d9bc8efe7",
+  "project": {
+    "project": "B08 E13 E3 Demo",
+    "provenance_url": "https://github.com/Delario17/DevOps-Course-Assignment",
+    "provenance_base": "c9c8aead2c1cede2b6d0e66f4c74604b8d64ca0b",
+    "provenance_e12": "5348a9125827e1afcc79b2b2e51f78407b637b07",
+    "candidate_sha256": "9e34e5298cfdc71723ea34395b1126b86c83eba6e46320120dc40753363c85ca",
+    "repo": "/course/data/e13-b08-project/repo",
+    "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+    "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+    "candidate": "/course/data/e13-b08-project/candidate.Dockerfile",
+    "expected_output": "1",
+    "build_timeout": 600
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7393476cd123c2fdc61b91ef19212498c63a52589c186876ff58d6a632fc10a7"
+    },
+    {
+      "path": "project/b08-e13-project.git.tar.gz",
+      "sha256": "452c2eaa2157613eca0486c574625a54ec62f2d8b5eb68217b80944db3f742ec"
+    },
+    {
+      "path": "project/candidate.Dockerfile",
+      "sha256": "9e34e5298cfdc71723ea34395b1126b86c83eba6e46320120dc40753363c85ca"
+    },
+    {
+      "path": "project/e11-a.json",
+      "sha256": "132b214950e40cf5a9a24da2ffae41ba594e6446b619ef31f021164a7fd6f807"
+    },
+    {
+      "path": "project/e12.json",
+      "sha256": "8032b9ce91449e7763b07a8bd4280f460a9faba953463eab04d97b6db146ba9d"
+    },
+    {
+      "path": "project/project.json",
+      "sha256": "75778d3e0d4b0c0f9a037e4cb3fd710e849df0fd8f28addf2e47c329d8aa27b4"
+    },
+    {
+      "path": "发送给A08.md",
+      "sha256": "bb1bcaba414c4d511e2b74ef0ae9950712dfe97d7d6eeeb3547be2016312088d"
+    }
+  ]
+}
