@@ -31,3 +31,7 @@ E8/E9 共同整合分支为 `a08/e8-e9`，个人分支为 `a08/<学号>/e8-e9`�
 ## E10—E12 准备
 
 新增 [E10](E10/README.md)、[E11](E11/README.md)、[E12](E12/README.md) 骨架与E11/E12课程参考实现；实验结果待运行。协作约定见 [E12/WORKFLOW.md](E12/WORKFLOW.md)。
+
+## E13–E14 准备
+
+E10–E12 已经 PR #34 合并。新增 [E13](E13/README.md)、[E14](E14/README.md) 骨架及课程脚本，实验待执行。共同分支 `a08/e13-e14`，见 [协作约定](E13/WORKFLOW.md)。
