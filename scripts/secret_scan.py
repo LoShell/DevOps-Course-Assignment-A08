@@ -30,10 +30,20 @@ def mask(s):
 
 def scan_text(text, where):
     hits = []
+    source_path = where
     for n, line in enumerate(text.splitlines(), 1):
+        if where == "git-history" and line.startswith("diff --git "):
+            source_path = line.rsplit(" b/", 1)[-1]
         for name, pat in PATTERNS:
             for m in pat.finditer(line):
                 value = m.group(m.lastindex or 0)
+                # Only the exact published C6 probe in its course manual is exempt.
+                # Runtime evidence uses a separate scanner and must still reject it.
+                if (source_path == "course-support/e13e14/manuals/01_E13交叉测试与门禁.md"
+                        and value == "sk-" + "demo1234567890abcdefghijk"
+                        and line.lstrip("+-").startswith("printf ")
+                        and "work/e13-c6/probe.log" in line):
+                    continue
                 if name == "密钥赋值" and PLACEHOLDER.search(value):
                     continue
                 hits.append(f"{where}:{n}  {name}  {mask(value)}")
@@ -83,7 +93,7 @@ def main():
         hits.append(".env 权限过宽：执行 chmod 600 .env")
 
     if args.history and in_git:
-        log = git(root, "log", "--all", "-p", "--no-color").stdout
+        log = git(root, "-c", "core.quotepath=false", "log", "--all", "-p", "--no-color").stdout
         hits += scan_text(log, "git-history")
     if args.image:
         for cmd, where in ((["docker", "history", "--no-trunc", "--format", "{{.CreatedBy}}", args.image], "image-history"),
