@@ -30,8 +30,13 @@ E8/E9 共同整合分支为 `a08/e8-e9`，个人分支为 `a08/<学号>/e8-e9`�
 
 ## E10—E12 准备
 
-新增 [E10](E10/README.md)、[E11](E11/README.md)、[E12](E12/README.md) 骨架与E11/E12课程参考实现；实验结果待运行。协作约定见 [E12/WORKFLOW.md](E12/WORKFLOW.md)。
+新增 [E10](E10/README.md)、[E11](E11/README.md)、[E12](E12/README.md) 实验与E11/E12集成实现；实验已完成，见 [统一状态](E12/STATUS.md)。协作约定见 [E12/WORKFLOW.md](E12/WORKFLOW.md)。
 
 ## E13–E14 准备
 
 E10–E12 已经 PR #34 合并。新增 [E13](E13/README.md)、[E14](E14/README.md) 骨架及课程脚本，实验待执行。共同分支 `a08/e13-e14`，见 [协作约定](E13/WORKFLOW.md)。
+
+
+## E10–E12阶段收尾
+
+E10–E12实验、原包核验和四人组合回归已完成；4518a20的三项CI通过，PR #34已合入main（1234012ddee812eadb06bbc9f7259a3e407ea6de）。课程平台上传状态未记录。 证据边界见[统一状态](E12/STATUS.md)。
