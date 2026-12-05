@@ -15,3 +15,5 @@ bundle恢复精确四提交，相邻变更main.c/main.c/Makefile，最终受版�
 服务器：/root/devops-submissions/241250088/E9/integrated/run-2RkkZuoK。
 电脑：D:\MYfile\3-1\Devops\Lab\241250088\E9\integrated。
 双端与清单哈希一致。源码包与E8同版本，原始证据包不同，不能相互替代。
+
+收尾版本、最终CI、18轮原包核验与交付边界见 [E8—E9统一状态](../../E8/STATUS.md)。

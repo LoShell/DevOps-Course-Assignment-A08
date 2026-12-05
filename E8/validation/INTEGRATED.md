@@ -12,3 +12,5 @@ OUT为work/e8-A-manual.zTJjf8，共用回归目录work/e89-241250088-integrated-
 服务器：/root/devops-submissions/241250088/E8/integrated/run-AfCQY0fm。
 电脑：D:\MYfile\3-1\Devops\Lab\241250088\E8\integrated。
 双端与清单哈希一致。原始包留在仓库外，Git仅保存摘要和核验索引。
+
+收尾版本、最终CI、18轮原包核验与交付边界见 [E8—E9统一状态](../STATUS.md)。
