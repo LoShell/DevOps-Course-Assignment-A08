@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-05",
+  "status": "B08 supplied four-service evidence verified; A08 formal runtime pending group gate",
+  "B08_runner_sha": "53681fa76800f51fc954db576f1b2be404085b89",
+  "B08_runs": {
+    "E14-fixed": {
+      "status": "SUCCEEDED",
+      "job_id": "job-aacdf926d0a04ea387988f6f9cedd1ac",
+      "trace_id": "trace-6c6215dcb6ae474d932e934f2a14d69b",
+      "base": "5ae085b2544cff4cbbc71fd516aad915e7318383",
+      "target": "814dec4ee4a84070de15b6eae57ef330f3a9ad7b",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifacts": 162,
+      "error": null
+    },
+    "E14-B08": {
+      "status": "SUCCEEDED",
+      "job_id": "job-dcf8f52e74db4c288e6032b45f928713",
+      "trace_id": "trace-dd017423c7cd4e878818e5ff26adbd68",
+      "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifacts": 167,
+      "error": null
+    },
+    "E14-A08": {
+      "status": "SUCCEEDED",
+      "job_id": "job-f9fccf36b0464e6a9300058adfb79124",
+      "trace_id": "trace-40f798c2b25844b8aa3c6984a7a24151",
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifacts": 165,
+      "error": null
+    },
+    "E14-timeout": {
+      "status": "FAILED",
+      "job_id": "job-f8f06cf2d43a4ddba1af395167666b56",
+      "trace_id": "trace-153f2dcf0a36410ab8264b580a5e5646",
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [],
+      "artifacts": 37,
+      "error": "draft HTTP 422: {\"status\": \"FAILED\", \"role\": \"draft\", \"error_code\": \"TIMEOUT\", \"error\": \"DRAFT_TIMED_OUT: Docker client command exceeded 0.01s\"}\n"
+    },
+    "E14-recovery": {
+      "status": "SUCCEEDED",
+      "job_id": "job-46625fe6d22d482c890d807412e7e69a",
+      "trace_id": "trace-64f0b7d526c042f4962ccfcd90a00b12",
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifacts": 165,
+      "error": null
+    }
+  },
+  "B08_role_logs": {
+    "E14-fixed": [
+      "buildchecker",
+      "draft",
+      "echecker",
+      "mdfixer"
+    ],
+    "E14-B08": [
+      "buildchecker",
+      "draft",
+      "echecker",
+      "mdfixer"
+    ],
+    "E14-A08": [
+      "buildchecker",
+      "draft",
+      "echecker",
+      "mdfixer"
+    ],
+    "E14-recovery": [
+      "buildchecker",
+      "draft",
+      "echecker",
+      "mdfixer"
+    ]
+  },
+  "A08_compose_config": "PASS",
+  "raw_archive_sha256": "70fa85621ec4806b056387239db6f6296c41515c2c6aff472b20401c78106a03",
+  "ci_checked": {
+    "checked_on": "2026-12-05 Asia/Shanghai",
+    "a08_sha": "9c46bf2c2ada338926be0457e475e89fdefb71b3",
+    "a08": {
+      "workflow_runs": [
+        {
+          "id": 47320791336,
+          "name": "E11-E12 integration",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 53,
+          "jobs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791336/jobs",
+          "logs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791336/logs",
+          "workflow_id": 435574935
+        },
+        {
+          "id": 47320791198,
+          "name": "E7 A quality gate",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 161,
+          "jobs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791198/jobs",
+          "logs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791198/logs",
+          "workflow_id": 401338688
+        },
+        {
+          "id": 47320791427,
+          "name": "E8-E10 teaching validation",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 84,
+          "jobs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791427/jobs",
+          "logs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791427/logs",
+          "workflow_id": 421070544
+        },
+        {
+          "id": 47320791208,
+          "name": "E13-E14 integration gate",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 9,
+          "jobs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791208/jobs",
+          "logs_url": "https://api.github.com/repos/LoShell/DevOps-Course-Assignment-A08/actions/runs/47320791208/logs",
+          "workflow_id": 440680005
+        }
+      ]
+    },
+    "b08_sha": "53681fa76800f51fc954db576f1b2be404085b89",
+    "b08": {
+      "workflow_runs": [
+        {
+          "id": 47250754838,
+          "name": "E8-E10 teaching validation",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 98,
+          "jobs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754838/jobs",
+          "logs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754838/logs",
+          "workflow_id": 414238465
+        },
+        {
+          "id": 47250754749,
+          "name": "E13-E14 integration gate",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 20,
+          "jobs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754749/jobs",
+          "logs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754749/logs",
+          "workflow_id": 437991274
+        },
+        {
+          "id": 47250754748,
+          "name": "E7 B quality gate",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 126,
+          "jobs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754748/jobs",
+          "logs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754748/logs",
+          "workflow_id": 408894718
+        },
+        {
+          "id": 47250754808,
+          "name": "E11-E12 integration",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 58,
+          "jobs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754808/jobs",
+          "logs_url": "https://api.github.com/repos/Delario17/B08-E7-to-the-end/actions/runs/47250754808/logs",
+          "workflow_id": 431422477
+        }
+      ]
+    },
+    "b08_interface": {
+      "blob_sha": "92dc489b2d9a014af4b470e20e3a5983f4aa5229",
+      "url": "https://github.com/Delario17/B08-E7-to-the-end/blob/53681fa76800f51fc954db576f1b2be404085b89/labs/e11e12/pipeline.py"
+    }
+  }
+}
