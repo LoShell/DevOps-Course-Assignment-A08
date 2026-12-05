@@ -6,7 +6,7 @@ from pathlib import Path
 from verify_evidence_241250097 import read, require, sha, verify_manifest, verify_run
 
 
-def audit(root):
+def audit(root, original_a, interface_source):
     manifest_count = verify_manifest(root)
     evidence = root / "evidence"
     work, data = evidence / "work", evidence / "data"
@@ -40,7 +40,8 @@ def audit(root):
     consumer = work / "C1-A08-report"
     consumed = read(consumer / "fixed-md-input.json")
     require((consumer / "fixed-md-input.json").read_bytes() == fixed.read_bytes(), "B08 consumed different bytes")
-    a_results = list((data / "e13-a08-report").rglob("result.json"))
+    a_results = [p for p in original_a.rglob("result.json")
+                 if read(p).get("schema_version") == "e11e12-1"]
     require(len(a_results) == 1, "Missing original A report result")
     source_folder = a_results[0].parent
     source = verify_run(source_folder, "SUCCEEDED")
@@ -50,6 +51,10 @@ def audit(root):
             (source["job_id"], source["trace_id"], sha(source_report)), "A-to-B source linkage mismatch")
     require(provenance["uri"] == f"artifact://{source['job_id']}/incremental-check.json", "Wrong source URI")
     require(consumed["data"] == read(source_report)["data"], "Handoff changed A findings")
+    interface = interface_source.read_text(encoding="utf-8")
+    require("if 'fixed_report_sha256' in request:" in interface
+            and "envelope=load_artifact(fixed, request['fixed_report_sha256'])" in interface,
+            "Pinned B08 source does not expose the expected report-hash interface")
     logs = (work / "deployment/services.log").read_text(encoding="utf-8")
     role_checks = {}
     for name in ("E14-fixed", "E14-B08", "E14-A08", "E14-recovery"):
@@ -74,6 +79,7 @@ def audit(root):
                 "repository": "Delario17/B08-E7-to-the-end",
                 "commit": "53681fa76800f51fc954db576f1b2be404085b89",
                 "path": "labs/e11e12/pipeline.py",
+                "downloaded_source_sha256": sha(interface_source),
                 "verification": "GitHub source at supplied SHA checks fixed_report_sha256 via load_artifact before consumption"},
             "limits": ["B08 services were executed by B08; audited by 241250097",
                        "B08 four-service results do not prove A08 cloud deployment acceptance",
@@ -83,8 +89,10 @@ def audit(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
+    parser.add_argument("--original-a", type=Path, required=True)
+    parser.add_argument("--interface-source", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    result = audit(args.root)
+    result = audit(args.root, args.original_a, args.interface_source)
     args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("B08_RECEIPT_AUDIT=PASS", "manifest_files=", result["manifest_files"], "runs=", len(result["runs"]))
