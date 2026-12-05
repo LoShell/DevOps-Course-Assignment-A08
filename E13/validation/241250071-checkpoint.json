@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-05",
+  "student_id": "241250071",
+  "source_sha": "9c46bf2c2ada338926be0457e475e89fdefb71b3",
+  "image": {
+    "tag": "course-e11e12:241250071",
+    "id": "sha256:31d11e9ac59d5fb8d965355dc41f2104caf22dff51d5ef3a83329c9326febc70"
+  },
+  "server_archive": null,
+  "local_archive": null,
+  "runs": [
+    {
+      "case": "baseline-original-default-debian-source",
+      "path": "work/e13-071-baseline-bI2SqzCS/evidence/result.json",
+      "status": "FAILED",
+      "base_commit": "0671b04a7b102b354aae44b7e9782d47cb80b6aa",
+      "target_commit": "22d3de2012aec25905553f763ece2720bcc5e39c",
+      "job_id": "job-a509b470faca4cbc83cbe562cfdd0744",
+      "trace_id": "trace-575350c92ad24d6293119c84f1ccef78",
+      "error": {
+        "code": "DRAFT_FAILED",
+        "message": "Docker client command exceeded 600s"
+      }
+    },
+    {
+      "case": "baseline-mirror-candidate",
+      "path": "work/e13-071-baseline-mirror-xT2cEqNF/evidence/result.json",
+      "status": "SUCCEEDED",
+      "base_commit": "0671b04a7b102b354aae44b7e9782d47cb80b6aa",
+      "target_commit": "22d3de2012aec25905553f763ece2720bcc5e39c",
+      "job_id": "job-dbc965cc5c6c4045a2692a77f5e9f795",
+      "trace_id": "trace-511465e25cae4530820c46317e65589a",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ]
+    },
+    {
+      "case": "H1-jsmn",
+      "path": "work/e13-071-h1-run-pcTmaOlA/evidence/result.json",
+      "status": "SUCCEEDED",
+      "base_commit": "66a6dafcc20cea76bf017923d3db725d78407845",
+      "target_commit": "948a1d30cd758d32d45a50f788e5a95fb1d89c69",
+      "job_id": "job-0ddfb9d41c0a4fe48dc279deaca5105e",
+      "trace_id": "trace-fb84cc91e0024783bc6eb760f6540c2a",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "repair_edits": [
+        {
+          "target": "helper.o",
+          "dependency": "extra.h",
+          "style": "direct"
+        }
+      ],
+      "final_findings": []
+    },
+    {
+      "case": "C5-B08-readonly-rollback-review",
+      "path": "work/e13-071-c5-b08-return-vn80bTC0/a08-c5-review.json",
+      "status": "VERIFIED_READ_ONLY",
+      "outer_archive_sha256": "0a75ddaf9b92c7acc283e2f2dbe8d23a60eed21f6d26cac22e9dc9b3a06c270f",
+      "review_sha256": "ef600662093dc8c34f93473c630a05afc752b8abdfc2f7d35396950877398ead",
+      "accepted": false,
+      "rollback": true,
+      "source_unchanged": true,
+      "before_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "after_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "execution_attribution": "B08 executed; A08/241250071 verified read-only evidence."
+    },
+    {
+      "case": "C7-B08-real-project-isolation",
+      "path": "work/e13-071-c7-b08-real-5A0GmXMg",
+      "status": "SUCCEEDED",
+      "outer_archive_sha256": "bc3a51542381156b15c0c04253708bb3704d713b5210b2b4badf6d1d9bc8efe7",
+      "base_commit": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target_commit": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "failed_job_id": "job-3679aaf275974fa1b140bbb3faa9ab8e",
+      "failed_trace_id": "trace-fa713394b8c6495fa7f54592532e945c",
+      "failed_error_code": "COMMAND_FAILED",
+      "success_job_id": "job-d0364866cfd249e79dafbf95b304f99e",
+      "success_trace_id": "trace-f6676b03fe65449aa7e01cb6a5ee0637",
+      "verified_success_artifacts": 87,
+      "conclusion": "C7_B08_REAL_ISOLATION=PASS"
+    }
+  ],
+  "scope": "H1、C5只读验收与C7失败隔离已完成；C1-C4、C6、C8、H2、H3及E13整体门禁尚未判通过；E14未开始。"
+}
