@@ -19,4 +19,4 @@
 - baseline：源码 `369a8c82b73e53fb220fca28b89f3fc786e386e3`，OUT `work/e8-A-manual.UDAQ79`，服务器包 `/root/devops-submissions/241250097/E8/baseline/run-xjN3g98o`，电脑SHA-256全部一致。
 - personal：源码 `f7757f2d45d0dd73487c67cda7a4409c4b1396f4`，OUT `work/e8-A-manual.hWDQak`，服务器包 `/root/devops-submissions/241250097/E8/personal/run-RWhoKtWs`，电脑SHA-256全部一致。
 
-完整报告、实际集合、日志、trace定位和哈希见本阶段 records/241250097.md 与验收CSV。GCC依赖扫描只覆盖允许配置下本地头文件；缓存对预处理变化保守刷新全部两个目标，不是精细到单目标的最优失效策略。E9参考路线仅GCC全量，个人P1/P3另有真实动态核对；不以未执行检查冒充动态通过。E10个人验收未开展。
+完整报告、实际集合、日志、trace定位和哈希见本阶段 records/241250097.md 与验收CSV。GCC依赖扫描只覆盖允许配置下本地头文件；缓存对预处理变化保守刷新全部两个目标，不是精细到单目标的最优失效策略。E9参考路线仅GCC全量，个人P1/P3另有真实动态核对；不以未执行检查冒充动态通过。E10个人验收不属于本轮E8/E9交付范围。

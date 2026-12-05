@@ -9,7 +9,7 @@
 | 范从钰 241250071 | config.h间接include失效 | 间接头文件指令变化，边不变但应刷新 | include-invalidation | [PR #26](https://github.com/LoShell/DevOps-Course-Assignment-A08/pull/26)已合并，E8回归8项/E9回归9项；E9个人包组长抽查通过 |
 | 叶原原 241250076 | helper间接包含及旧证据保持 | 配置刷新、拒绝、证据保持与恢复 | configuration-evidence | [PR #24](https://github.com/LoShell/DevOps-Course-Assignment-A08/pull/24)已合并，定向3项/回归10项；E9个人包组长抽查通过 |
 
-合并记录：#24→83813593dfcd9ed181d1aa0e4ef4fecfc3670127；#25→bf59291d09473a6c072b4764231208f1bc93e3a7；#23→2a4abddf5d524459c4d1665262a13e33fc8c74ae；#26→04f386971d8f924cbdd85401c1f3583935c9b1c4。集成测试16项全部通过，见两阶段validation/INTEGRATED.md。个人历史测试数量与集成数量不混用。其他成员未抽查的E8/基线原包不标为组长独立核验；证据全集中下载及最终CI/平台交付仍待完成。
+合并记录：#24→83813593dfcd9ed181d1aa0e4ef4fecfc3670127；#25→bf59291d09473a6c072b4764231208f1bc93e3a7；#23→2a4abddf5d524459c4d1665262a13e33fc8c74ae；#26→04f386971d8f924cbdd85401c1f3583935c9b1c4。集成测试16项全部通过，见两阶段validation/INTEGRATED.md。个人历史测试数量与集成数量不混用。后续补齐9轮原包并独立核验，累计18轮完成；最终CI及PR #27合并完成，课程平台上传状态未记录。
 
 每人文件：labs/e8e10/test_student_<学号>.py、E8/records/<学号>.md、E9/records/<学号>.md、对应验收 CSV；专项为 E8/review/<专项文件名>.md 和 E9/review/<专项文件名>.md。课程三份模板保留在 docs/students/<学号>/e8-e10/，个人报告链接两阶段记录，避免重复维护实验结果。
 

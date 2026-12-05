@@ -1,6 +1,6 @@
 # E8—E9 测试计划
 
-当前仅定义判定，尚未执行。服务器运行采用 Python unittest。课程原有 test_profile.py 七项保持不动；个人文件命名 test_student_<学号>.py，统一发现模式 test*.py。
+本文件保留测试设计；集成版本04f3869已执行16项测试，全部通过（3.582s，退出0），见 [集成记录](validation/INTEGRATED.md)。服务器运行采用 Python unittest。课程原有 test_profile.py 七项保持不动；个人文件命名 test_student_<学号>.py，统一发现模式 test*.py。
 
 ## 基线验收
 

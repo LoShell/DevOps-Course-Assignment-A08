@@ -77,4 +77,4 @@ echo "EXIT=$CODE EVIDENCE=$RUN"
 
 所有实际路径、任务号及归档哈希见[个人记录](records/241250088.md)和[校验索引](validation/241250088-checkpoint.json)。服务器检查点 E13-088-checkpoint-DIqjNLg3 已通过本机 13 项校验，四轮成功任务产物已离线复核。原始包不提交 Git。
 
-C1：A 侧成功，B 侧回传待签收；C2–C8 与 H1–H3 待各负责人实测。正式 E13 门禁未通过，E14 实际项目部署与候选发布待开展。按[分工](CONTRIBUTIONS.md)推进，不要求 088 包办其他人的专项。
+C1 已签收；C2–C8 与 H1–H3 原始证据已核验，成员 PR 已合并，E13 门禁通过。088 的 A08 E14 正式四服务运行、故障恢复和归档也已完成；候选仍待发布。按[统一状态](STATUS.md)及[分工](CONTRIBUTIONS.md)推进后续个人复核与发布确认。
