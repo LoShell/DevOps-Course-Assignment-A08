@@ -1,0 +1,86 @@
+{
+  "archive_sha256": "707cd09b37b69db0312fcef8292edac0c777b5a906bd1e82625bff53630481bc",
+  "base_commit": "1234012ddee812eadb06bbc9f7259a3e407ea6de",
+  "files": [
+    {
+      "source": "DevOps_E13_E14_学生材料/操作手册/00_公共准备.md",
+      "path": "course-support/e13e14/manuals/00_公共准备.md",
+      "sha256": "a9acaa370c70f36f33769e5d7032cca43d2db360536df597282bb04649dd17ac"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/操作手册/01_E13交叉测试与门禁.md",
+      "path": "course-support/e13e14/manuals/01_E13交叉测试与门禁.md",
+      "sha256": "e009914affd4a5d3008dbba33a88246b4ee2c4945bc6b9949d8fe54d8c6ef87f"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/操作手册/02_E14候选发布.md",
+      "path": "course-support/e13e14/manuals/02_E14候选发布.md",
+      "sha256": "74135818f4e27936ceab34a89c9c6af01ab746455cc4e8f2c54d91e0a05cf4b5"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/操作手册/03_E13三个项目运行指南.md",
+      "path": "course-support/e13e14/manuals/03_E13三个项目运行指南.md",
+      "sha256": "974b570d8dee17d31964af5bac398c59204ff4662115a600c327602d7122a716"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/.github/workflows/e13e14.yml",
+      "path": ".github/workflows/e13e14.yml",
+      "sha256": "4ac1abc5c1e0a7f8f059595c16e40ec3c2d3b1ce7fa82876ca3e0d07610b68c3"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/compose.yaml",
+      "path": "labs/e13e14/compose.yaml",
+      "sha256": "78dc33830933a6ae8727b6631453a079450c5d097fe30dd748562971fac620a9"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/e13-upstream-student.zip",
+      "path": "course-support/e13e14/e13-upstream-student.zip",
+      "sha256": "d9818c5f34d6ff5b6016222dabd7f56daca09ceaa5f525be214e146e3d485435"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/handoff_a_to_b.py",
+      "path": "labs/e13e14/handoff_a_to_b.py",
+      "sha256": "42c3dae65cd22bd4cdd66617bf31050a694ed0b76c12ab9206ef9f3d32a02f6c"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/orchestrate.py",
+      "path": "labs/e13e14/orchestrate.py",
+      "sha256": "d55433611a2d4467f3b6fa74cf5b964bd94dadf8c975bad340ae9350d2655a17"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/README.md",
+      "path": "labs/e13e14/README.md",
+      "sha256": "548a60e27453aa4c4e03ca9ec266e08f4da56794057e3ee154503a07aa17924a"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/scan_runtime_logs.py",
+      "path": "labs/e13e14/scan_runtime_logs.py",
+      "sha256": "1304657c1e51f1b4c2772fa7e104e04102e84a8be3d4277af708b8f519c45c34"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/service.py",
+      "path": "labs/e13e14/service.py",
+      "sha256": "6f5a7847fd4f2b138eb5ecbe5b52694fa448bb46937add3e346ce1e3b7df8c63"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/实验包/tests/test_handoff.py",
+      "path": "labs/e13e14/tests/test_handoff.py",
+      "sha256": "040c4779fe8e00cbe6031a64bb5eb618333e5bb211bac6f77e8ee9a7e1716067"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/模板/交叉测试记录.md",
+      "path": "E13/templates/交叉测试记录.md",
+      "sha256": "cd8acb2b1c5b00e9530017a69b89d1356105d4a1c6d073db504b958c8d9b41a3"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/模板/候选发布说明.md",
+      "path": "E14/templates/候选发布说明.md",
+      "sha256": "4461cf3d68d1f60e882c4355fc3c8f552755d166fe75ce77597b7bd2683d9d08"
+    },
+    {
+      "source": "DevOps_E13_E14_学生材料/模板/缺陷Issue与修复PR.md",
+      "path": "E13/templates/缺陷Issue与修复PR.md",
+      "sha256": "a03c66e30a2b7604928015888bcb3a261fc8b04670e53ab1fec0bb59d30a46bf"
+    }
+  ]
+}

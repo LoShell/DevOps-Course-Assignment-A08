@@ -17,5 +17,11 @@
     "restart-test-source.tar": "3a69876d28f0ad4f55df527c0a5cd047fa736414a1b433fb895661f4ad34b556"
   },
   "scope": "Four-member source integration matches current Python implementation; persisted-state recovery uses synthetic initial states and real isolated HTTP service; not a live build crash experiment.",
-  "ci": "Final shared-branch push checks pending; not marked passed in advance"
+  "ci": "4518a20 E7/E8-E10/E11-E12 checks succeeded; run identities saved with final delivery; raw artifacts not redownloaded",
+  "main_merge": {
+    "pr": 34,
+    "commit": "1234012ddee812eadb06bbc9f7259a3e407ea6de",
+    "status": "merged"
+  },
+  "platform_submission": "not recorded"
 }

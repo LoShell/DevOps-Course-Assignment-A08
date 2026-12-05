@@ -1,5 +1,7 @@
 # E11 declarations 专项核验
 
+> 最终状态：实验与个人贡献已合入main（PR #34）；下文SHA、日志、计时、CI及未完成项描述保留当轮历史。后续共同收尾见 [统一状态](../../E12/STATUS.md)。
+
 状态：本人专项完成，等待组长审阅；共同 E11-B 独立证据待 B 组交换。
 
 - 测试源码：`fcd5ad47bb50379adfaab774b306bafe920fa7ab`；镜像：`course-e11e12:241250097` / `sha256:94d1d1d65c9b3dd50165ca259fed9479eb0d03750ae8aff55104ad72cdf7650e`。

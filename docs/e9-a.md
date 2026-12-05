@@ -1,6 +1,6 @@
 # A08 E9：EChecker 逐提交更新
 
-状态：2026-11-18 四人贡献已合并，16项集成回归、服务器C0—C3、最终动态重检及原包核验通过。整合PR、最终CI归档与平台交付待完成。
+状态：2026-11-18 四人贡献已合并，16项集成回归、服务器C0—C3、最终动态重检及原包核验通过。整合PR #27已合并，最终CI及原包归档已核验；课程平台上传状态未记录。
 
 ## 目标
 
@@ -34,4 +34,6 @@ C1/C2/C3各自actual/declared/findings与同状态全量一致。C3另用真实B
 
 组长个人版本71a4eda新增helper函数体复用及已有桥接头间接include失效用例，定向2项、回归9项通过，持久化OUT work/e9-A-manual.WzDiYf，两步均与全量一致且最终动态重检通过。bundle与原始证据已核验，见 [个人轮审计](../E9/validation/personal-241250088-local-audit.json)。服务器归档 /root/devops-submissions/241250088/E9/personal/run-YD11gDYR，双端实际文件哈希与下载清单对照一致。
 
-四人个人结果见records、review和贡献表；三个其他成员的E9个人包已由组长电脑独立抽查，见 [抽查JSON](../E9/validation/peer-sample-audit.json)。公共lab.py未改变，个人历史测试数量与集成16项分别记录。当前仍待最终文档CI、共同分支至main整合PR、原始证据集中收齐和平台提交。E10的30行性能矩阵属于后续阶段，不将公共CI中的演示作为个人完成记录。
+四人个人结果见records、review和贡献表；三个其他成员的E9个人包已由组长电脑独立抽查，见 [抽查JSON](../E9/validation/peer-sample-audit.json)。公共lab.py未改变，个人历史测试数量与集成16项分别记录。最终文档CI、整合PR #27和18轮原包集中核验已完成；课程平台上传状态未记录。E10的30行性能矩阵属于后续阶段，不将公共CI中的演示作为个人完成记录。
+
+收尾版本、最终CI、18轮原包核验与交付边界见 [E8—E9统一状态](../E8/STATUS.md)。
