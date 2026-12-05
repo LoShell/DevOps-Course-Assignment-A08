@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-05",
+  "source_sha": "781486f2dbe65b6ef087d3a503544facd2dc548e",
+  "worktree_clean": true,
+  "image_id": "sha256:965dfc2f38c05e28d28ed2901818daf4bfffd3192e0bc10b900d727a1ef4d3f7",
+  "server_archive": "/root/241250088/E14-final-3WanYF3r",
+  "archive_checks": [
+    {
+      "file": "./compose-resolved.yaml",
+      "sha256": "8bc8cafc44c9eb8ad608da3a534813104ba4d836c145895d06dc69b40eb80efd"
+    },
+    {
+      "file": "./e14-088-a08-mPh2GhQO-verified.json",
+      "sha256": "6f56f8a70a5a4f24711e98f3d4bf2d37adc13b648b228ffa35ca054829dded27"
+    },
+    {
+      "file": "./e14-088-b08-u9YX0T0D-verified.json",
+      "sha256": "4a815cce2b8eb8df6018bd0b20ed07940ff394d902ae4825354af98cb51ffd22"
+    },
+    {
+      "file": "./E14-088-evidence.tar.gz",
+      "sha256": "703d2272615c3442ef8624fdad14b6a895bda6fda6eca9bf831a9862d62e29b5"
+    },
+    {
+      "file": "./e14-088-recovery-g7G4tBMH-verified.json",
+      "sha256": "ccd9e294e42c7841f482faa2cc572fb9d39edbbd59fef44472f50d1cafd5ff51"
+    },
+    {
+      "file": "./e14-088-sample-ovvrvAbC-verified.json",
+      "sha256": "cf92dfd13d3b3064c4dd0f41c5e1d556254958485c9e9f41d87ee1bcd2f3a880"
+    },
+    {
+      "file": "./E14-project-inputs.tar.gz",
+      "sha256": "8156d6798f0cba38847219e271b5501bfc2f3bec0a2ce40279bc46f73a5185e8"
+    },
+    {
+      "file": "./image-inspect.json",
+      "sha256": "8c7b78db16bfa4b559041765577491b028229edb0fd8f7dc5a367cb4eef1246a"
+    },
+    {
+      "file": "./runtime-scan.txt",
+      "sha256": "04d81ad415355d160ab83e460ff6a8a74b0ae5c094bf826b8d641254bf100663"
+    },
+    {
+      "file": "./services-after-stop.txt",
+      "sha256": "d063e8d9c5f526672207333572c62599e9671c6e587f3d06f37040584b7c5db5"
+    },
+    {
+      "file": "./services-before-stop.txt",
+      "sha256": "7e654278a89118e156f0a145fe8daac21e9e0546e80d988056c9d71e705183b1"
+    },
+    {
+      "file": "./services-final.log",
+      "sha256": "a4f4ab83f6036db7251b7e831b95f456f8b86a2f4eb742b7666dde1e09e2b4ed"
+    },
+    {
+      "file": "./source-sha.txt",
+      "sha256": "82c6bee464ad4bb572ee9605cf770e4d1c49049e5d5170d2b9cf1b81e52cee7f"
+    },
+    {
+      "file": "./stop.log",
+      "sha256": "bac03d95db9e091fd9ed4a827568164c10b9e3f6e3af61e1a8e47112c7435db9"
+    },
+    {
+      "file": "./tool-source.tar",
+      "sha256": "d254a3c7363ceec6fd8015f03e1bd99e54c29bd40639bbfc2ede080bc55a5cf3"
+    },
+    {
+      "file": "./worktree.patch",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "./worktree-status.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "runs": [
+    {
+      "path": "work/e14-088-sample-ovvrvAbC/evidence/result.json",
+      "status": "SUCCEEDED",
+      "base": "d7174133fc263ebc2f8f01b04886f4b305c2ee45",
+      "target": "0fab89c13bc908d3e19bc7b6536ce16c53df0a6d",
+      "job_id": "job-ad56ddd6a5ec40858ed9ca8d94351210",
+      "trace_id": "trace-0c1c3afffb28451b91de674c07ac13b1",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "verified_artifacts": 162,
+      "error": null
+    },
+    {
+      "path": "work/e14-088-a08-mPh2GhQO/evidence/result.json",
+      "status": "SUCCEEDED",
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-486a8d80cfaf46249c0baf7ecda80984",
+      "trace_id": "trace-ec0de32fdb4a489eb5681a1357973253",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "verified_artifacts": 165,
+      "error": null
+    },
+    {
+      "path": "work/e14-088-b08-u9YX0T0D/evidence/result.json",
+      "status": "SUCCEEDED",
+      "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "job_id": "job-65ff4ca9d01c4d30a0d0e37dfaec80ac",
+      "trace_id": "trace-5b5f590000f443a691a08ccc49349302",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "verified_artifacts": 167,
+      "error": null
+    },
+    {
+      "path": "work/e14-088-recovery-g7G4tBMH/recovered/result.json",
+      "status": "SUCCEEDED",
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-bb99b4433527431ca112d48e858c336e",
+      "trace_id": "trace-0c8331d9b47843e38a0c85a629a7c0f5",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "verified_artifacts": 165,
+      "error": null
+    },
+    {
+      "path": "work/e14-088-recovery-g7G4tBMH/timeout/result.json",
+      "status": "FAILED",
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-47913261435f4cd08bf7e2220dbcee97",
+      "trace_id": "trace-ac5344484a7c44f496fc2d6bb0712a3b",
+      "stages": [],
+      "verified_artifacts": 37,
+      "error": "draft HTTP 422: {\"status\": \"FAILED\", \"role\": \"draft\", \"error_code\": \"TIMEOUT\", \"error\": \"DRAFT_TIMED_OUT: Docker client command exceeded 0.01s\"}\n"
+    }
+  ],
+  "total_artifacts": 696,
+  "release_status": "candidate pending publication"
+}
