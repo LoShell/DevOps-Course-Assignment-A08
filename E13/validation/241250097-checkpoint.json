@@ -1,0 +1,321 @@
+{
+  "execution_source_sha": "9c46bf2c2ada338926be0457e475e89fdefb71b3",
+  "verification_source_sha": "9cf312b606886d9ee461bd6f0c3bba842c6c6393",
+  "server_evidence": "/root/241250097/buildchecker/work/e13-097-tr54wONe",
+  "image_id": "sha256:94d1d1d65c9b3dd50165ca259fed9479eb0d03750ae8aff55104ad72cdf7650e",
+  "runs": {
+    "A08": {
+      "status": "SUCCEEDED",
+      "job_id": "job-745bfd0e4d654476ba88c1a5d1c8d029",
+      "trace_id": "trace-50202ecbc3d54db59b647f49a223f3fc",
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [
+        "full-check",
+        "incremental-check"
+      ],
+      "artifacts": 85,
+      "error": null
+    },
+    "B08": {
+      "status": "SUCCEEDED",
+      "job_id": "job-290391de35e7472d8955b2947e0ebcf0",
+      "trace_id": "trace-9969ccbee2504f088d0006391c3a1211",
+      "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "stages": [
+        "full-check",
+        "incremental-check"
+      ],
+      "artifacts": 87,
+      "error": null
+    },
+    "H2": {
+      "status": "SUCCEEDED",
+      "job_id": "job-5d151d64399941d984c68ba7370c257b",
+      "trace_id": "trace-dee6a670c77f4cb8bac58717a9979d92",
+      "base": "aafc740a2cac05a74541abede93b7d59ed23b87f",
+      "target": "3aadb81763c79651e4dfa99b725ba921ee2b8a39",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifacts": 177,
+      "error": null
+    }
+  },
+  "runtime_scan": "runtime log scan: text_files=2896 hits=0 errors=0",
+  "date": "2026-12-05",
+  "C2_C3_cases": 14,
+  "C2_C3_rejections": 10,
+  "C2_C3_acceptances": 4,
+  "baseline_tests": 25,
+  "e13_contract_tests": 4,
+  "raw_archive": "/root/devops-submissions/241250097/E13-E14/run-tr54wONe/E13-E14-241250097-raw-evidence.tar.gz",
+  "raw_archive_sha256": "70fa85621ec4806b056387239db6f6296c41515c2c6aff472b20401c78106a03",
+  "raw_archive_bytes": 5112023,
+  "raw_manifest_files": 3098,
+  "scope": "personal C2/C3/H2 complete; overall group gates remain separate",
+  "B08_receipt": {
+    "status": "PASS",
+    "scope": "independent audit of supplied B08 execution evidence",
+    "manifest_files": 1866,
+    "runner_sha": "53681fa76800f51fc954db576f1b2be404085b89",
+    "image": "sha256:4b096c10dbbe7cb815c24b7a5af74a6731cdfb8667cf22975f56c48244f8405f",
+    "original_A_report": {
+      "status": "SUCCEEDED",
+      "job_id": "job-574a218e4def42ea90c985769fba6910",
+      "trace_id": "trace-cd5fdc6b669b4e65ab6e7b5854464e9d",
+      "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "stages": [
+        "full-check",
+        "incremental-check"
+      ],
+      "artifacts": 87,
+      "error": null
+    },
+    "fixed_report_sha256": "b1caa14a4997150b995d20d4f16db2d47468d4e8c31879abd2ae1305ba5fd86a",
+    "tampered_report_sha256": "791cd903b95c8a4f76b063d1d22b7d594ba4625c7b9d5bf5ef73f610b5f2c7f6",
+    "stale_report_sha256": "f7a9dbe3844ad7bcc8834ee76910223fd1fb928500c39430c0fe1a16d95ab2f5",
+    "runs": {
+      "C1-A08-report": {
+        "status": "SUCCEEDED",
+        "job_id": "job-a40a46cc774641c4a767b7abcb1587a4",
+        "trace_id": "trace-74a1915185e8471f9407d302e9978ba1",
+        "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+        "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+        "stages": [
+          "draft",
+          "fixed-md",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 100,
+        "error": null
+      },
+      "C2-old-report": {
+        "status": "FAILED",
+        "job_id": "job-55ef2a7ddb5b4fc7a7f669df89042f2f",
+        "trace_id": "trace-00649ba806884092a233ea74f244099e",
+        "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+        "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+        "stages": [
+          "draft"
+        ],
+        "artifacts": 48,
+        "error": {
+          "code": "STALE_REPORT",
+          "message": "Report belongs to another commit"
+        }
+      },
+      "C3-altered-report": {
+        "status": "FAILED",
+        "job_id": "job-e998c923b6214bb49d87a83558d17dba",
+        "trace_id": "trace-e10782296c534173bfd46996c2b2342e",
+        "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+        "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+        "stages": [
+          "draft"
+        ],
+        "artifacts": 48,
+        "error": {
+          "code": "ARTIFACT_HASH_MISMATCH",
+          "message": "Artifact content changed during transfer"
+        }
+      },
+      "H1-jsmn": {
+        "status": "SUCCEEDED",
+        "job_id": "job-633ee3a7924a4101aeca49795427a1c1",
+        "trace_id": "trace-f0354889e720439a810890be9dff8d26",
+        "base": "66a6dafcc20cea76bf017923d3db725d78407845",
+        "target": "948a1d30cd758d32d45a50f788e5a95fb1d89c69",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 177,
+        "error": null
+      },
+      "H2-inih": {
+        "status": "SUCCEEDED",
+        "job_id": "job-7994dd4416f44fb5b88bce729437d6f8",
+        "trace_id": "trace-5e81b8365a39449c940fc52e6e3c0b80",
+        "base": "aafc740a2cac05a74541abede93b7d59ed23b87f",
+        "target": "3aadb81763c79651e4dfa99b725ba921ee2b8a39",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 177,
+        "error": null
+      },
+      "H3-tiny-aes": {
+        "status": "SUCCEEDED",
+        "job_id": "job-4161c4296b534c93bf9c227ee3dda3c3",
+        "trace_id": "trace-cfd7287c330c46149a8f1262f979b755",
+        "base": "dc8099306d7023b7337328d718149973e7b17978",
+        "target": "5640bb69a01e64559207e9f74d15a9ae71a4d0f3",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 177,
+        "error": null
+      },
+      "a08-independent": {
+        "status": "SUCCEEDED",
+        "job_id": "job-459f4cac88b9467eb530071bbc52e6ce",
+        "trace_id": "trace-d70b629f053e41d7a15605da82ce5694",
+        "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+        "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 159,
+        "error": null
+      },
+      "C4-a08-build-timeout": {
+        "status": "FAILED",
+        "job_id": "job-cfa25c2f4b0b4a318065c1b1d8025435",
+        "trace_id": "trace-75c9284165d143968f462ab18320c6eb",
+        "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+        "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+        "stages": [],
+        "artifacts": 36,
+        "error": {
+          "code": "DRAFT_FAILED",
+          "message": "Docker client command exceeded 0.01s"
+        }
+      },
+      "E14-fixed": {
+        "status": "SUCCEEDED",
+        "job_id": "job-aacdf926d0a04ea387988f6f9cedd1ac",
+        "trace_id": "trace-6c6215dcb6ae474d932e934f2a14d69b",
+        "base": "5ae085b2544cff4cbbc71fd516aad915e7318383",
+        "target": "814dec4ee4a84070de15b6eae57ef330f3a9ad7b",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 162,
+        "error": null
+      },
+      "E14-B08": {
+        "status": "SUCCEEDED",
+        "job_id": "job-dcf8f52e74db4c288e6032b45f928713",
+        "trace_id": "trace-dd017423c7cd4e878818e5ff26adbd68",
+        "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+        "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 167,
+        "error": null
+      },
+      "E14-A08": {
+        "status": "SUCCEEDED",
+        "job_id": "job-f9fccf36b0464e6a9300058adfb79124",
+        "trace_id": "trace-40f798c2b25844b8aa3c6984a7a24151",
+        "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+        "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 165,
+        "error": null
+      },
+      "E14-timeout": {
+        "status": "FAILED",
+        "job_id": "job-f8f06cf2d43a4ddba1af395167666b56",
+        "trace_id": "trace-153f2dcf0a36410ab8264b580a5e5646",
+        "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+        "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+        "stages": [],
+        "artifacts": 37,
+        "error": "draft HTTP 422: {\"status\": \"FAILED\", \"role\": \"draft\", \"error_code\": \"TIMEOUT\", \"error\": \"DRAFT_TIMED_OUT: Docker client command exceeded 0.01s\"}\n"
+      },
+      "E14-recovery": {
+        "status": "SUCCEEDED",
+        "job_id": "job-46625fe6d22d482c890d807412e7e69a",
+        "trace_id": "trace-64f0b7d526c042f4962ccfcd90a00b12",
+        "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+        "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+        "stages": [
+          "draft",
+          "full-check",
+          "incremental-check",
+          "repair",
+          "recheck"
+        ],
+        "artifacts": 165,
+        "error": null
+      }
+    },
+    "four_role_logs": {
+      "E14-fixed": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ],
+      "E14-B08": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ],
+      "E14-A08": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ],
+      "E14-recovery": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ]
+    },
+    "B08_source_interface": {
+      "repository": "Delario17/B08-E7-to-the-end",
+      "commit": "53681fa76800f51fc954db576f1b2be404085b89",
+      "path": "labs/e11e12/pipeline.py",
+      "downloaded_source_sha256": "4a7044feb10976b90ae690605acc67e5493e355e8546dbf752848877e7292e4a",
+      "verification": "GitHub source at supplied SHA checks fixed_report_sha256 via load_artifact before consumption"
+    },
+    "limits": [
+      "B08 services were executed by B08; audited by 241250097",
+      "B08 four-service results do not prove A08 cloud deployment acceptance",
+      "Release tag and final integration repository require group agreement"
+    ]
+  }
+}
