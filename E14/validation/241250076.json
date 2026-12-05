@@ -1,0 +1,21 @@
+{
+  "student": "241250076",
+  "date": "2026-12-05",
+  "source_sha": "9c46bf2c2ada338926be0457e475e89fdefb71b3",
+  "status": "PENDING_E13_GATE",
+  "preflight": {
+    "compose_exit_code": 0,
+    "contracts_exit_code": 0,
+    "roles": [
+      "buildchecker",
+      "draft",
+      "echecker",
+      "mdfixer"
+    ],
+    "rc_tag_present": false,
+    "contracts_passed": 4
+  },
+  "actual_project_four_service_run": "NOT_RUN",
+  "evidence_archive_index": "../../E13/validation/241250076.json",
+  "evidence_directory": "evidence/e14-preflight"
+}

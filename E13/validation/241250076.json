@@ -1,0 +1,230 @@
+{
+  "student": "241250076",
+  "date": "2026-12-05",
+  "scope": "A08 isolated deployment using the A08 v2 and received B08 projects",
+  "source_sha": "9c46bf2c2ada338926be0457e475e89fdefb71b3",
+  "teaching_image": {
+    "tag": "course-e11e12:241250076",
+    "id": "sha256:67a6a7c35dac9aa2089cb1a68db0d64025293e45470494fed699b7a5a8e3b804",
+    "platform": "linux/amd64"
+  },
+  "input_archives": {
+    "a08_v2_sha256": "99d7710727de411fa38119f283815198d37a7a5697544f7a945da9518702de02",
+    "b08_bare_sha256": "452c2eaa2157613eca0486c574625a54ec62f2d8b5eb68217b80944db3f742ec",
+    "b08_received_files_verified": 7,
+    "teacher_zip_sha256": "d9818c5f34d6ff5b6016222dabd7f56daca09ceaa5f525be214e146e3d485435"
+  },
+  "h3_upstream_sha": "23856752fbd139da0b8ca6e471a13d5bcc99a08d",
+  "baseline": {
+    "exit_code": 0,
+    "tests_passed": 25
+  },
+  "runs": {
+    "c4-a08": {
+      "status": "FAILED",
+      "error": {
+        "code": "DRAFT_FAILED",
+        "message": "Docker client command exceeded 0.01s"
+      },
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-8bc970f8d9824b99b3f610b03c4ebfb5",
+      "trace_id": "trace-f66728152bfe409da8ea5143286bf183",
+      "verified_artifacts": 36,
+      "result_sha256": "95952e3e14a2a2276c85ea4d1572bda5e2f4c8d80d2db9e68eaf184b4256ea2f",
+      "request_sha256": "c0ba7b2827218f220dced5da3398319acb3e5fe9412b7a776b3af8cedca59e7d",
+      "stages": [],
+      "draft_status": "TIMED_OUT",
+      "fault_timeout_seconds": 0.01,
+      "residual_check": {
+        "tags": [
+          "e6-draft-replay:70a7961e1422403fb2370c4cc1046033-1"
+        ],
+        "build_processes": [],
+        "verification_container_id": null,
+        "containers": [],
+        "tagged_images": []
+      },
+      "exit_code": 1
+    },
+    "c4-b08": {
+      "status": "FAILED",
+      "error": {
+        "code": "DRAFT_FAILED",
+        "message": "Docker client command exceeded 0.01s"
+      },
+      "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "job_id": "job-251ef0f87e2a488eb891423112995527",
+      "trace_id": "trace-885036d6bd44481690128e6181196e92",
+      "verified_artifacts": 37,
+      "result_sha256": "d31c4c71602b4227cba11e275852a3acf6aecb66f78bc903ed32ccbb82aced2d",
+      "request_sha256": "e538b216ba0d7b902399ebddb599e5cb77bb5543e77baa0a78fd60aa12544900",
+      "stages": [],
+      "draft_status": "TIMED_OUT",
+      "fault_timeout_seconds": 0.01,
+      "residual_check": {
+        "tags": [
+          "e6-draft-replay:3b886bf1ed1b47e98710491cb58d5207-1"
+        ],
+        "build_processes": [],
+        "verification_container_id": null,
+        "containers": [],
+        "tagged_images": []
+      },
+      "exit_code": 1
+    },
+    "normal-a08": {
+      "status": "SUCCEEDED",
+      "error": null,
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-5d29f185c90c41b194a4f63e9792aeab",
+      "trace_id": "trace-39d5be97dc9746099ad99968454d4c95",
+      "verified_artifacts": 159,
+      "result_sha256": "b81a8cf62c15ec07d057a6f5eb218a662a31cdf45339135e884538d71f1e90ab",
+      "request_sha256": "7150ec8c704c9b0b47f6371894de57f443700385a03bfea991e63867b65560ea",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "candidate_sha256": "f452e29d63fdc65176d94d5fa302d24764f318a9296b0b86bf5b457d0bd88539",
+      "draft_image_sha256": "sha256:3dca8d15d769f2ae523a5f2a011f52b899cb490c0d59595e93ee1179f8955ab7",
+      "incremental_report_sha256": "7a1fca78b4d1db5267a3a27e1e0581623cd98a93a7068f6715feeb5e77d5ddf2",
+      "patch_sha256": "e40890ba3189adb69c054a8156e389595a12526731a639fc8ef743c8bbc632e0",
+      "patch_accepted": true,
+      "recheck_missing": 0,
+      "recheck_finding_types": [
+        "REDUNDANT"
+      ],
+      "exit_code": 0
+    },
+    "normal-b08": {
+      "status": "SUCCEEDED",
+      "error": null,
+      "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "job_id": "job-d958459bf5bc4a899f4cf83bd2ebdad8",
+      "trace_id": "trace-789af5960e884c718261bb0807cb0699",
+      "verified_artifacts": 161,
+      "result_sha256": "1a4796dbf2cd237f8842f143931e39ca14ff807005847a40bafb21390b41313d",
+      "request_sha256": "8032b9ce91449e7763b07a8bd4280f460a9faba953463eab04d97b6db146ba9d",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "candidate_sha256": "9e34e5298cfdc71723ea34395b1126b86c83eba6e46320120dc40753363c85ca",
+      "draft_image_sha256": "sha256:8fe605a35da1456d9b66ea0285399f420c0da5bf24fca3768b34c00d49e3fe90",
+      "incremental_report_sha256": "875e8d0857f2e412b221eee02e8e177d9f6ef4442857bbd35a30df385542b023",
+      "patch_sha256": "1d3b2eeaf93f9d4489b46d47945cf513ff5d0272ac725d25ca43982887fbe705",
+      "patch_accepted": true,
+      "recheck_missing": 0,
+      "recheck_finding_types": [],
+      "exit_code": 0
+    },
+    "h3": {
+      "status": "SUCCEEDED",
+      "error": null,
+      "base": "dc8099306d7023b7337328d718149973e7b17978",
+      "target": "5640bb69a01e64559207e9f74d15a9ae71a4d0f3",
+      "job_id": "job-8504e67b5ae9490bb7ba54518562c57b",
+      "trace_id": "trace-490a0071236345a5a2ae9ec8581d583a",
+      "verified_artifacts": 177,
+      "result_sha256": "c9024c6cb21eadbd4655881e9668ded1e3122d5821434c353d7df7ea511258eb",
+      "request_sha256": "7ae23ad1461630e55c67e58ebc780612dea82d53e38ab4ea4982699ce7cbd7fd",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "candidate_sha256": "08305c26b934d66ed96bd0ea149a597fcbe0be23d363511ab75037c51476eee9",
+      "draft_image_sha256": "sha256:f2775e1f98fa1359bcf685ede5e959338e717c9079da519bb527437e7e720c3b",
+      "incremental_report_sha256": "5275ddbccc28a767c36d425a40d7ef0fba2266e6a97f84932a5462eef79eb55e",
+      "patch_sha256": "ccd510fc4ebbd03405bf0f0e73c1624e9d5a88480de0820aebe8f781e41773b5",
+      "patch_accepted": true,
+      "recheck_missing": 0,
+      "recheck_finding_types": [],
+      "exit_code": 0
+    },
+    "c8-a08": {
+      "status": "SUCCEEDED",
+      "error": null,
+      "base": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "job_id": "job-4489a67efe384b06b42d480479071f80",
+      "trace_id": "trace-74fb06d0912f48dfbb68bc785d7445bb",
+      "verified_artifacts": 85,
+      "result_sha256": "b36332239b78d31ea73cd56857864bffcff8fd30ee74ecf24fdc6c07ad63b7ac",
+      "request_sha256": "8f788a8232308523b38f905285d8af8657c9283d6a45b85808ef92fbae058fb4",
+      "stages": [
+        "full-check",
+        "incremental-check"
+      ],
+      "http_status": [
+        202,
+        202,
+        409
+      ],
+      "new_jobs": 1,
+      "conflict": "IDEMPOTENCY_CONFLICT"
+    },
+    "c8-b08": {
+      "status": "SUCCEEDED",
+      "error": null,
+      "base": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "job_id": "job-6147cc64694f4854b74bcd108396d5c9",
+      "trace_id": "trace-9c39600575c64f36a80861696bbc3fbc",
+      "verified_artifacts": 87,
+      "result_sha256": "2b139c180cdec0639e29f818e37eb3bb188fd495a4f25ce1126aab68c7b916ec",
+      "request_sha256": "132b214950e40cf5a9a24da2ffae41ba594e6446b619ef31f021164a7fd6f807",
+      "stages": [
+        "full-check",
+        "incremental-check"
+      ],
+      "http_status": [
+        202,
+        202,
+        409
+      ],
+      "new_jobs": 1,
+      "conflict": "IDEMPOTENCY_CONFLICT"
+    }
+  },
+  "scans": {
+    "exit_codes": {
+      "a08-draft-image": 0,
+      "a08-project-source-history": 0,
+      "a08-tool-source-history-image": 0,
+      "b08-draft-image": 0,
+      "b08-project-source-history": 0,
+      "h3-draft-image": 0,
+      "probe-clean": 0,
+      "probe-hit": 1,
+      "runtime-logs": 0
+    },
+    "probe_sha256": {
+      "before": "eaa23e89f5ce97902e127ab7e3131d08c5752d43b0c760a178a7dbfb83a445a0",
+      "after": "4149894cbf0da8022229bcd4b0587b0d3038606cecf175387568722155e778e7"
+    },
+    "runtime_logs": {
+      "text_files": 773,
+      "hits": 0,
+      "errors": 0
+    }
+  },
+  "archive": {
+    "server_path": "/root/devops-submissions/241250076/E13-E14-run-AwIrVFYl/A08-241250076-E13-E14-AwIrVFYl.tar.gz",
+    "filename": "A08-241250076-E13-E14-AwIrVFYl.tar.gz",
+    "sha256": "27b93d5aeb9c98b26e922893ccd21a61952d1203bb2c92c86d6544cd99bf3505",
+    "manifest_verified_files": 918
+  }
+}
